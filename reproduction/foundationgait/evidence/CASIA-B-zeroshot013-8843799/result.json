@@ -1,0 +1,20 @@
+{
+  "dataset": "CASIA-B",
+  "mode": "zeroshot013",
+  "observed": {
+    "NM@R1": 94.02,
+    "BG@R1": 75.46,
+    "CL@R1": 40.14
+  },
+  "paper_targets": {
+    "NM@R1": 94.0,
+    "BG@R1": 75.4,
+    "CL@R1": 40.2
+  },
+  "difference_percentage_points": {
+    "NM@R1": 0.01999999999999602,
+    "BG@R1": 0.05999999999998806,
+    "CL@R1": -0.060000000000002274
+  },
+  "interpretation": "Differences are reported, not automatically declared a reproduction success."
+}

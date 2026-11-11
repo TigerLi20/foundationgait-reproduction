@@ -1,0 +1,226 @@
+{
+  "source": "https://www.kaggle.com/datasets/yeeandres/casiagdb",
+  "version": 1,
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/yeeandres/casiagdb?datasetVersionNumber=1",
+  "official_readme_url": "http://www.cbsr.ia.ac.cn/GaitDatasetB-silh.zip",
+  "archive_bytes": 989822783,
+  "archive_sha256": "ab414d1158116147f8634115c313d3dd797a94a3825023548952f67623aab81e",
+  "mirror_metadata": {
+    "subtitleNullable": "For Motion Prediction",
+    "creatorNameNullable": "Yee Andres",
+    "totalBytesNullable": 775623277,
+    "licenseNameNullable": "Data files \u00a9 Original Authors",
+    "descriptionNullable": "",
+    "ownerNameNullable": "Yee Andres",
+    "ownerRefNullable": "yeeandres",
+    "titleNullable": "CASIA-GD-B",
+    "currentVersionNumberNullable": 1,
+    "usabilityRatingNullable": 0.375,
+    "thumbnailImageUrlNullable": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-87.png-7845571/dataset-thumbnail.png",
+    "id": 1900223,
+    "ref": "yeeandres/casiagdb",
+    "subtitle": "For Motion Prediction",
+    "hasSubtitle": true,
+    "creatorName": "Yee Andres",
+    "hasCreatorName": true,
+    "creatorUrl": "",
+    "hasCreatorUrl": false,
+    "totalBytes": 775623277,
+    "hasTotalBytes": true,
+    "url": "",
+    "hasUrl": false,
+    "lastUpdated": "2022-01-30T08:51:53.82Z",
+    "downloadCount": 116,
+    "isPrivate": false,
+    "isFeatured": false,
+    "licenseName": "Data files \u00a9 Original Authors",
+    "hasLicenseName": true,
+    "description": "",
+    "hasDescription": true,
+    "ownerName": "Yee Andres",
+    "hasOwnerName": true,
+    "ownerRef": "yeeandres",
+    "hasOwnerRef": true,
+    "kernelCount": 1,
+    "title": "CASIA-GD-B",
+    "hasTitle": true,
+    "topicCount": 0,
+    "viewCount": 1321,
+    "voteCount": 3,
+    "currentVersionNumber": 1,
+    "hasCurrentVersionNumber": true,
+    "usabilityRating": 0.375,
+    "hasUsabilityRating": true,
+    "tags": [
+      {
+        "nameNullable": "religion and belief systems",
+        "descriptionNullable": "",
+        "fullPathNullable": "subject > people and society > religion and belief systems",
+        "ref": "religion and belief systems",
+        "name": "religion and belief systems",
+        "hasName": true,
+        "description": "",
+        "hasDescription": true,
+        "fullPath": "subject > people and society > religion and belief systems",
+        "hasFullPath": true,
+        "competitionCount": 0,
+        "datasetCount": 10040,
+        "scriptCount": 618,
+        "totalCount": 10658
+      }
+    ],
+    "files": [],
+    "versions": [
+      {
+        "creatorNameNullable": "Yee Andres",
+        "creatorRefNullable": "casiagdb",
+        "versionNotesNullable": "Initial release",
+        "statusNullable": "Ready",
+        "versionNumber": 1,
+        "creationDate": "2022-01-30T08:51:53.82Z",
+        "creatorName": "Yee Andres",
+        "hasCreatorName": true,
+        "creatorRef": "casiagdb",
+        "hasCreatorRef": true,
+        "versionNotes": "Initial release",
+        "hasVersionNotes": true,
+        "status": "Ready",
+        "hasStatus": true
+      }
+    ],
+    "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-87.png-7845571/dataset-thumbnail.png",
+    "hasThumbnailImageUrl": true
+  },
+  "test_subjects": [
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "080",
+    "081",
+    "082",
+    "083",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089",
+    "090",
+    "091",
+    "092",
+    "093",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124"
+  ],
+  "test_sequence_count": 5486,
+  "test_frame_count": 447361,
+  "minimum_frames_per_sequence": 2,
+  "maximum_frames_per_sequence": 165,
+  "raw_root": "/tmp/foundationgait-casiab-8843259.WqOdt1/CASIA-B",
+  "nominal_test_sequence_count": 5500,
+  "absent_nominal_sequences": [
+    [
+      "079",
+      "bg-02",
+      "054"
+    ],
+    [
+      "079",
+      "bg-02",
+      "162"
+    ],
+    [
+      "088",
+      "nm-03",
+      "054"
+    ],
+    [
+      "088",
+      "nm-03",
+      "126"
+    ],
+    [
+      "088",
+      "nm-03",
+      "162"
+    ],
+    [
+      "088",
+      "nm-03",
+      "180"
+    ],
+    [
+      "088",
+      "nm-04",
+      "054"
+    ],
+    [
+      "088",
+      "nm-04",
+      "126"
+    ],
+    [
+      "088",
+      "nm-04",
+      "162"
+    ],
+    [
+      "088",
+      "nm-04",
+      "180"
+    ],
+    [
+      "109",
+      "nm-01",
+      "126"
+    ],
+    [
+      "109",
+      "nm-01",
+      "144"
+    ],
+    [
+      "109",
+      "nm-01",
+      "162"
+    ],
+    [
+      "109",
+      "nm-01",
+      "180"
+    ]
+  ],
+  "reference": "/oscar/scratch/tfli/foundationgait/OpenGait/reproduction/foundationgait/casiab_reference.json",
+  "limitation": "Public mirror; equivalence to the unavailable official archive is not established by an official checksum."
+}

@@ -1,0 +1,2 @@
+SHA256 verified; strict load succeeded; zeroshot synthetic inference: (1, 512, 31)
+This is a compatibility check. Dataset accuracy has not been measured by this check.

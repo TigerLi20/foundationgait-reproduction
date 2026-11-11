@@ -1,0 +1,13 @@
+# Conservative environment for the released code; torch installed separately.
+numpy==1.26.4
+PyYAML==6.0.2
+opencv-python-headless==4.10.0.84
+kornia==0.7.4
+lightly==1.5.22
+einops==0.8.0
+matplotlib==3.9.2
+scikit-learn==1.5.2
+imageio==2.36.0
+tensorboard==2.18.0
+tqdm==4.67.1
+py7zr==0.22.0
