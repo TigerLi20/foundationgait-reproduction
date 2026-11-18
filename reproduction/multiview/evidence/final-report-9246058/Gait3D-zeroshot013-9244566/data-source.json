@@ -1,0 +1,11 @@
+{
+  "file_id": "1n4IN6-hRLVS6suqoUIWqIhBliY-ghBYF",
+  "archive_bytes": 6919133478,
+  "archive_sha256": "53e6f4178ecaf0f854d37b3d50599038964b45e471365979734157b4df8b4321",
+  "raw_sequences": 25309,
+  "raw_frames": 3279239,
+  "expanded_png_bytes": 7492156289,
+  "data_root": "/oscar/scratch/tfli/foundationgait/data/Gait3D-pkl",
+  "elapsed_seconds": 976.8674526289105,
+  "synchronized_groups_verified": false
+}

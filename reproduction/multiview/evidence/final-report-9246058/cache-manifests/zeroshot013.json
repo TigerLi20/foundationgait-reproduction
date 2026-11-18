@@ -1,0 +1,21 @@
+{
+  "mode": "zeroshot013",
+  "sequences": 13592,
+  "embedding_shape": [
+    13592,
+    512,
+    31
+  ],
+  "dtype": "float32",
+  "elapsed_seconds": 1335.3015032596886,
+  "checkpoint_sha256": "5dee7955a3ffed583447181a2408f943f81ecdffe5d848249679a2738b52ab2e",
+  "config_sha256": "bdeb77c169ef2121be37af0ae7b85cd1823515a573bb2514620e978b3fa4e698",
+  "upstream_test_metrics": {
+    "scalar/test_accuracy/NM@R1": 94.01818181818182,
+    "scalar/test_accuracy/BG@R1": 75.45754545454545,
+    "scalar/test_accuracy/CL@R1": 40.13636363636363
+  },
+  "encoder_frozen": true,
+  "host": "gpu2260.oscar.ccv.brown.edu",
+  "slurm_job_id": "9244329"
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "Gait3D",
+  "mode": "zeroshot013",
+  "observed": {
+    "Rank-1": 47.999998927116394,
+    "Rank-5": 66.50000214576721
+  },
+  "paper_targets": {
+    "Rank-1": 48.0,
+    "Rank-5": 66.5
+  },
+  "difference_percentage_points": {
+    "Rank-1": -1.0728836059570312e-06,
+    "Rank-5": 2.1457672119140625e-06
+  },
+  "interpretation": "Differences are reported, not automatically declared a reproduction success."
+}

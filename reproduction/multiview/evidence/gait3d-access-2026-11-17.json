@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-11-17",
+  "method": "Unauthenticated HTTPS requests from the local environment; bounded byte-range probes only, no archive downloaded.",
+  "folder_accessible": true,
+  "google_account_connection_required_for_these_probes": false,
+  "files": [
+    {
+      "file": "2D_Silhouettes.zip",
+      "file_id": "1n4IN6-hRLVS6suqoUIWqIhBliY-ghBYF",
+      "status": 206,
+      "content_type": "application/octet-stream",
+      "content_disposition": "attachment; filename=\"2D_Silhouettes.zip\"",
+      "content_range": "bytes 0-63/6919133478",
+      "content_length": "64",
+      "zip_header_verified": true,
+      "bytes_read_from_archive": 64
+    },
+    {
+      "file": "Gait3D-pkls.zip",
+      "file_id": "1f6WaxhV9ZUvudyMlS3_dV6udpEZ2y54q",
+      "status": 206,
+      "content_type": "application/octet-stream",
+      "content_disposition": "attachment; filename=\"Gait3D-pkls.zip\"",
+      "content_range": "bytes 0-63/3361757281",
+      "content_length": "64",
+      "zip_header_verified": true,
+      "bytes_read_from_archive": 64
+    },
+    {
+      "file": "Gait3D.json",
+      "bytes": 101667,
+      "sha256": "886e278b25a2b9ba886fd3bd57c32d1698c1a6c3d419eb76e4aeec864e572abe",
+      "partition_counts": {
+        "PROBE_SET": 1000,
+        "TEST_SET": 1000,
+        "TRAIN_SET": 3000
+      },
+      "matches_repository_partition": true
+    }
+  ],
+  "limitations": [
+    "Archive byte-range access from OSCAR is not yet verified.",
+    "No complete dataset downloaded or extracted.",
+    "Baidu link failed in the web viewer and was not needed for successful Google Drive access."
+  ]
+}

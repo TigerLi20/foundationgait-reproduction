@@ -1,0 +1,26 @@
+{
+  "model": "GaitBase",
+  "dataset": "CASIA-B",
+  "setting": "released dataset-supervised checkpoint; no retraining here",
+  "observed": {
+    "NM@R1": 97.89,
+    "BG@R1": 93.87,
+    "CL@R1": 77.01
+  },
+  "paper_targets": {
+    "NM@R1": 97.6,
+    "BG@R1": 94.0,
+    "CL@R1": 77.4
+  },
+  "difference_percentage_points": {
+    "NM@R1": 0.29000000000000625,
+    "BG@R1": -0.12999999999999545,
+    "CL@R1": -0.39000000000000057
+  },
+  "checkpoint_revision": "4967ed67cf529f8dd4f9d10165955c3930ae7839",
+  "checkpoint_path": "CASIA-B/Baseline/GaitBase_DA/checkpoints/GaitBase_DA-60000.pt",
+  "checkpoint_sha256": "ff16d73d76780a1775cb4c8441ed262a9bf8836b14fad5dcec024f839c234d77",
+  "elapsed_seconds": 112.87986311898567,
+  "job_id": "9245966",
+  "host": "gpu2107.oscar.ccv.brown.edu"
+}

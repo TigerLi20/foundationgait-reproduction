@@ -1,0 +1,23 @@
+{
+  "model": "GaitBase",
+  "dataset": "Gait3D",
+  "setting": "released dataset-supervised checkpoint; no retraining here",
+  "observed": {
+    "Rank-1": 64.60000276565552,
+    "Rank-5": 81.5999984741211,
+    "mAP": 55.30689623096746,
+    "mINP": 36.75281609807456
+  },
+  "paper_targets": {
+    "Rank-1": 64.6
+  },
+  "difference_percentage_points": {
+    "Rank-1": 2.765655523262467e-06
+  },
+  "checkpoint_revision": "4967ed67cf529f8dd4f9d10165955c3930ae7839",
+  "checkpoint_path": "Gait3D/Baseline/GaitBase_DA/checkpoints/GaitBase_DA-60000.pt",
+  "checkpoint_sha256": "975a60098b7fe9414a8fc7e625f83a6ac189a89ea38322f1338cd2744fb1fc96",
+  "elapsed_seconds": 142.3292698506266,
+  "job_id": "9245967",
+  "host": "gpu2708.oscar.ccv.brown.edu"
+}
