@@ -1,0 +1,64 @@
+{
+  "status": "draft_pending_dataset_inspection",
+  "dataset": "full CCGR (not CCGR-Mini or CCGR-3D)",
+  "official_revision": "65e7cff26648c1faaebb31b5e4a75bac0f2c9103",
+  "encoder_modes": [
+    "zeroshot",
+    "zeroshot013"
+  ],
+  "encoder_policy": "Reuse released FoundationGait encoders, strictly load and freeze; no backbone training. Learned fusion uses fitting identity labels.",
+  "split_policy": "Keep official test identities excluded from fitting, normalization, validation and configuration selection; deterministically reserve 20% of observed official training identities for validation.",
+  "enrollment": "Separate NM1 gallery sequence at a held-out camera.",
+  "probe_grouping": "Same subject and walking-take identifier, distinct probe cameras; exclude gallery camera. Require source confirmation of same-walk correspondence.",
+  "camera_counts": [
+    1,
+    2,
+    3
+  ],
+  "methods": [
+    "matched single cameras",
+    "equal embedding average",
+    "equal distance average",
+    "learned fixed camera weights",
+    "quality-adaptive embedding weights"
+  ],
+  "adaptive_scorer": {
+    "inputs": [
+      "body-part-averaged frozen embedding",
+      "log frame count",
+      "foreground fraction",
+      "empty-frame fraction",
+      "border foreground fraction",
+      "adjacent silhouette IoU",
+      "foreground-area coefficient of variation"
+    ],
+    "quality_normalization": "fitting identities only",
+    "hidden_units": 32,
+    "initialization": "equal weights",
+    "missing_views": "masked before scoring and fusion; reject all-missing groups",
+    "gallery_or_test_labels_in_scorer": false
+  },
+  "comparison_policy": "Every method within a camera configuration uses the same eligible walking takes. Absent gallery enrollment counts as failure, not a dropped probe. No extra embedding renormalization.",
+  "configuration_selection": "Freeze without test features/accuracies after validating actual view IDs and measuring pilot runtime; exhaustive versus deterministic sampling not yet decided.",
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "report": [
+    "Rank-1/Rank-5",
+    "paired gains over matched singles and equal averages",
+    "95% subject-cluster bootstrap intervals with gallery fixed",
+    "per-condition and camera configuration results",
+    "adaptive weight distributions",
+    "missing-data coverage",
+    "runtime and archive/checkpoint/source provenance"
+  ],
+  "required_before_full_run": [
+    "Resolve official dataset download access",
+    "Verify archive integrity and inventory",
+    "Reconcile 971 partition identities with published 970",
+    "Validate silhouette payloads and same-walk grouping",
+    "Run pilot and freeze all settings before test evaluation"
+  ]
+}

@@ -1,0 +1,25 @@
+UNSENT DRAFT — fill in the bracketed fields before sending.
+
+To: GaitDB_admin@am.sanken.osaka-u.ac.jp
+Subject: OU-MVLP silhouette dataset access and current download location
+
+Dear OU-ISIR Gait Database Administrator,
+
+I am [full name], [position] at [institution], working with [supervisor or principal investigator]. We would like to request access to the OU-MVLP silhouette sequences for a research experiment comparing single-camera gait recognition with fusion of two or three camera views of the same walking pass, using OpenGait.
+
+We found the dataset page and release agreement in an August 2025 web archive, but the current www.am.sanken.osaka-u.ac.jp hostname is not resolving from our environment. Could you confirm the current download location, release agreement, and application procedure?
+
+Our experiment needs the per-frame silhouette sequences, subject partitions, and the metadata needed to match views from the same walking pass. We would keep outward and return walks separate when constructing fusion groups. GEI images alone would not be sufficient.
+
+We can arrange for the current release agreement to be signed by the appropriate institutional representative once you confirm the form and procedure.
+
+Thank you,
+[full name]
+[institution and department]
+[institutional email]
+
+Preparation notes (not part of the email):
+- The recipient above was recovered from the official page's archived contact image, captured August 21, 2025. Its current validity is unconfirmed.
+- The recovered agreement is release-agreement.pdf in this directory. It has not been signed or submitted.
+- The agreement asks the institutional representative for their name in capitals, position, signature, date, organization/address in capitals, and institutional email. It explicitly rejects free email domains such as Gmail and Yahoo for the representative.
+- No dataset archive was downloaded. See access-check.json for the retrieval results.

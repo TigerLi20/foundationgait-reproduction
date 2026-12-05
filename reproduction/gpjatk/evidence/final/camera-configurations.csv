@@ -1,0 +1,841 @@
+encoder,cameras,method,condition,gallery,probes,eligible_queries,rank1_percent
+zeroshot,1,Matched single cameras,Normal walking,c1,c2,96.0,47.916666666666664
+zeroshot,1,Matched single cameras,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot,1,Matched single cameras,Backpack,c1,c2,14.0,14.285714285714286
+zeroshot,1,Matched single cameras,Normal walking,c1,c3,96.0,91.66666666666667
+zeroshot,1,Matched single cameras,Changed clothes,c1,c3,24.0,79.16666666666667
+zeroshot,1,Matched single cameras,Backpack,c1,c3,14.0,71.42857142857143
+zeroshot,1,Matched single cameras,Normal walking,c1,c4,96.0,59.375
+zeroshot,1,Matched single cameras,Changed clothes,c1,c4,24.0,12.5
+zeroshot,1,Matched single cameras,Backpack,c1,c4,14.0,35.714285714285715
+zeroshot,1,Matched single cameras,Normal walking,c2,c1,96.0,31.25
+zeroshot,1,Matched single cameras,Changed clothes,c2,c1,24.0,12.5
+zeroshot,1,Matched single cameras,Backpack,c2,c1,14.0,35.714285714285715
+zeroshot,1,Matched single cameras,Normal walking,c2,c3,96.0,30.208333333333332
+zeroshot,1,Matched single cameras,Changed clothes,c2,c3,24.0,25.0
+zeroshot,1,Matched single cameras,Backpack,c2,c3,14.0,42.857142857142854
+zeroshot,1,Matched single cameras,Normal walking,c2,c4,96.0,71.875
+zeroshot,1,Matched single cameras,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot,1,Matched single cameras,Backpack,c2,c4,14.0,78.57142857142857
+zeroshot,1,Matched single cameras,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot,1,Matched single cameras,Changed clothes,c3,c1,24.0,62.5
+zeroshot,1,Matched single cameras,Backpack,c3,c1,14.0,71.42857142857143
+zeroshot,1,Matched single cameras,Normal walking,c3,c2,96.0,64.58333333333333
+zeroshot,1,Matched single cameras,Changed clothes,c3,c2,24.0,66.66666666666667
+zeroshot,1,Matched single cameras,Backpack,c3,c2,14.0,42.857142857142854
+zeroshot,1,Matched single cameras,Normal walking,c3,c4,96.0,62.5
+zeroshot,1,Matched single cameras,Changed clothes,c3,c4,24.0,37.5
+zeroshot,1,Matched single cameras,Backpack,c3,c4,14.0,64.28571428571429
+zeroshot,1,Matched single cameras,Normal walking,c4,c1,96.0,47.916666666666664
+zeroshot,1,Matched single cameras,Changed clothes,c4,c1,24.0,29.166666666666668
+zeroshot,1,Matched single cameras,Backpack,c4,c1,14.0,28.571428571428573
+zeroshot,1,Matched single cameras,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot,1,Matched single cameras,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot,1,Matched single cameras,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot,1,Matched single cameras,Normal walking,c4,c3,96.0,33.333333333333336
+zeroshot,1,Matched single cameras,Changed clothes,c4,c3,24.0,41.666666666666664
+zeroshot,1,Matched single cameras,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot,1,Equal embeddings,Normal walking,c1,c2,96.0,47.916666666666664
+zeroshot,1,Equal embeddings,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot,1,Equal embeddings,Backpack,c1,c2,14.0,14.285714285714286
+zeroshot,1,Equal embeddings,Normal walking,c1,c3,96.0,91.66666666666667
+zeroshot,1,Equal embeddings,Changed clothes,c1,c3,24.0,79.16666666666667
+zeroshot,1,Equal embeddings,Backpack,c1,c3,14.0,71.42857142857143
+zeroshot,1,Equal embeddings,Normal walking,c1,c4,96.0,59.375
+zeroshot,1,Equal embeddings,Changed clothes,c1,c4,24.0,12.5
+zeroshot,1,Equal embeddings,Backpack,c1,c4,14.0,35.714285714285715
+zeroshot,1,Equal embeddings,Normal walking,c2,c1,96.0,31.25
+zeroshot,1,Equal embeddings,Changed clothes,c2,c1,24.0,12.5
+zeroshot,1,Equal embeddings,Backpack,c2,c1,14.0,35.714285714285715
+zeroshot,1,Equal embeddings,Normal walking,c2,c3,96.0,30.208333333333332
+zeroshot,1,Equal embeddings,Changed clothes,c2,c3,24.0,25.0
+zeroshot,1,Equal embeddings,Backpack,c2,c3,14.0,42.857142857142854
+zeroshot,1,Equal embeddings,Normal walking,c2,c4,96.0,71.875
+zeroshot,1,Equal embeddings,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot,1,Equal embeddings,Backpack,c2,c4,14.0,78.57142857142857
+zeroshot,1,Equal embeddings,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot,1,Equal embeddings,Changed clothes,c3,c1,24.0,62.5
+zeroshot,1,Equal embeddings,Backpack,c3,c1,14.0,71.42857142857143
+zeroshot,1,Equal embeddings,Normal walking,c3,c2,96.0,64.58333333333333
+zeroshot,1,Equal embeddings,Changed clothes,c3,c2,24.0,66.66666666666667
+zeroshot,1,Equal embeddings,Backpack,c3,c2,14.0,42.857142857142854
+zeroshot,1,Equal embeddings,Normal walking,c3,c4,96.0,62.5
+zeroshot,1,Equal embeddings,Changed clothes,c3,c4,24.0,37.5
+zeroshot,1,Equal embeddings,Backpack,c3,c4,14.0,64.28571428571429
+zeroshot,1,Equal embeddings,Normal walking,c4,c1,96.0,47.916666666666664
+zeroshot,1,Equal embeddings,Changed clothes,c4,c1,24.0,29.166666666666668
+zeroshot,1,Equal embeddings,Backpack,c4,c1,14.0,28.571428571428573
+zeroshot,1,Equal embeddings,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot,1,Equal embeddings,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot,1,Equal embeddings,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot,1,Equal embeddings,Normal walking,c4,c3,96.0,33.333333333333336
+zeroshot,1,Equal embeddings,Changed clothes,c4,c3,24.0,41.666666666666664
+zeroshot,1,Equal embeddings,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot,1,Equal distances,Normal walking,c1,c2,96.0,47.916666666666664
+zeroshot,1,Equal distances,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot,1,Equal distances,Backpack,c1,c2,14.0,14.285714285714286
+zeroshot,1,Equal distances,Normal walking,c1,c3,96.0,91.66666666666667
+zeroshot,1,Equal distances,Changed clothes,c1,c3,24.0,79.16666666666667
+zeroshot,1,Equal distances,Backpack,c1,c3,14.0,71.42857142857143
+zeroshot,1,Equal distances,Normal walking,c1,c4,96.0,59.375
+zeroshot,1,Equal distances,Changed clothes,c1,c4,24.0,12.5
+zeroshot,1,Equal distances,Backpack,c1,c4,14.0,35.714285714285715
+zeroshot,1,Equal distances,Normal walking,c2,c1,96.0,31.25
+zeroshot,1,Equal distances,Changed clothes,c2,c1,24.0,12.5
+zeroshot,1,Equal distances,Backpack,c2,c1,14.0,35.714285714285715
+zeroshot,1,Equal distances,Normal walking,c2,c3,96.0,30.208333333333332
+zeroshot,1,Equal distances,Changed clothes,c2,c3,24.0,25.0
+zeroshot,1,Equal distances,Backpack,c2,c3,14.0,42.857142857142854
+zeroshot,1,Equal distances,Normal walking,c2,c4,96.0,71.875
+zeroshot,1,Equal distances,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot,1,Equal distances,Backpack,c2,c4,14.0,78.57142857142857
+zeroshot,1,Equal distances,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot,1,Equal distances,Changed clothes,c3,c1,24.0,62.5
+zeroshot,1,Equal distances,Backpack,c3,c1,14.0,71.42857142857143
+zeroshot,1,Equal distances,Normal walking,c3,c2,96.0,64.58333333333333
+zeroshot,1,Equal distances,Changed clothes,c3,c2,24.0,66.66666666666667
+zeroshot,1,Equal distances,Backpack,c3,c2,14.0,42.857142857142854
+zeroshot,1,Equal distances,Normal walking,c3,c4,96.0,62.5
+zeroshot,1,Equal distances,Changed clothes,c3,c4,24.0,37.5
+zeroshot,1,Equal distances,Backpack,c3,c4,14.0,64.28571428571429
+zeroshot,1,Equal distances,Normal walking,c4,c1,96.0,47.916666666666664
+zeroshot,1,Equal distances,Changed clothes,c4,c1,24.0,29.166666666666668
+zeroshot,1,Equal distances,Backpack,c4,c1,14.0,28.571428571428573
+zeroshot,1,Equal distances,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot,1,Equal distances,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot,1,Equal distances,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot,1,Equal distances,Normal walking,c4,c3,96.0,33.333333333333336
+zeroshot,1,Equal distances,Changed clothes,c4,c3,24.0,41.666666666666664
+zeroshot,1,Equal distances,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot,1,Fixed learned weights,Normal walking,c1,c2,96.0,47.916666666666664
+zeroshot,1,Fixed learned weights,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot,1,Fixed learned weights,Backpack,c1,c2,14.0,14.285714285714286
+zeroshot,1,Fixed learned weights,Normal walking,c1,c3,96.0,91.66666666666667
+zeroshot,1,Fixed learned weights,Changed clothes,c1,c3,24.0,79.16666666666667
+zeroshot,1,Fixed learned weights,Backpack,c1,c3,14.0,71.42857142857143
+zeroshot,1,Fixed learned weights,Normal walking,c1,c4,96.0,59.375
+zeroshot,1,Fixed learned weights,Changed clothes,c1,c4,24.0,12.5
+zeroshot,1,Fixed learned weights,Backpack,c1,c4,14.0,35.714285714285715
+zeroshot,1,Fixed learned weights,Normal walking,c2,c1,96.0,31.25
+zeroshot,1,Fixed learned weights,Changed clothes,c2,c1,24.0,12.5
+zeroshot,1,Fixed learned weights,Backpack,c2,c1,14.0,35.714285714285715
+zeroshot,1,Fixed learned weights,Normal walking,c2,c3,96.0,30.208333333333332
+zeroshot,1,Fixed learned weights,Changed clothes,c2,c3,24.0,25.0
+zeroshot,1,Fixed learned weights,Backpack,c2,c3,14.0,42.857142857142854
+zeroshot,1,Fixed learned weights,Normal walking,c2,c4,96.0,71.875
+zeroshot,1,Fixed learned weights,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot,1,Fixed learned weights,Backpack,c2,c4,14.0,78.57142857142857
+zeroshot,1,Fixed learned weights,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot,1,Fixed learned weights,Changed clothes,c3,c1,24.0,62.5
+zeroshot,1,Fixed learned weights,Backpack,c3,c1,14.0,71.42857142857143
+zeroshot,1,Fixed learned weights,Normal walking,c3,c2,96.0,64.58333333333333
+zeroshot,1,Fixed learned weights,Changed clothes,c3,c2,24.0,66.66666666666667
+zeroshot,1,Fixed learned weights,Backpack,c3,c2,14.0,42.857142857142854
+zeroshot,1,Fixed learned weights,Normal walking,c3,c4,96.0,62.5
+zeroshot,1,Fixed learned weights,Changed clothes,c3,c4,24.0,37.5
+zeroshot,1,Fixed learned weights,Backpack,c3,c4,14.0,64.28571428571429
+zeroshot,1,Fixed learned weights,Normal walking,c4,c1,96.0,47.916666666666664
+zeroshot,1,Fixed learned weights,Changed clothes,c4,c1,24.0,29.166666666666668
+zeroshot,1,Fixed learned weights,Backpack,c4,c1,14.0,28.571428571428573
+zeroshot,1,Fixed learned weights,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot,1,Fixed learned weights,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot,1,Fixed learned weights,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot,1,Fixed learned weights,Normal walking,c4,c3,96.0,33.333333333333336
+zeroshot,1,Fixed learned weights,Changed clothes,c4,c3,24.0,41.666666666666664
+zeroshot,1,Fixed learned weights,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot,1,Quality adaptive weights,Normal walking,c1,c2,96.0,47.916666666666664
+zeroshot,1,Quality adaptive weights,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot,1,Quality adaptive weights,Backpack,c1,c2,14.0,14.285714285714286
+zeroshot,1,Quality adaptive weights,Normal walking,c1,c3,96.0,91.66666666666667
+zeroshot,1,Quality adaptive weights,Changed clothes,c1,c3,24.0,79.16666666666667
+zeroshot,1,Quality adaptive weights,Backpack,c1,c3,14.0,71.42857142857143
+zeroshot,1,Quality adaptive weights,Normal walking,c1,c4,96.0,59.375
+zeroshot,1,Quality adaptive weights,Changed clothes,c1,c4,24.0,12.5
+zeroshot,1,Quality adaptive weights,Backpack,c1,c4,14.0,35.714285714285715
+zeroshot,1,Quality adaptive weights,Normal walking,c2,c1,96.0,31.25
+zeroshot,1,Quality adaptive weights,Changed clothes,c2,c1,24.0,12.5
+zeroshot,1,Quality adaptive weights,Backpack,c2,c1,14.0,35.714285714285715
+zeroshot,1,Quality adaptive weights,Normal walking,c2,c3,96.0,30.208333333333332
+zeroshot,1,Quality adaptive weights,Changed clothes,c2,c3,24.0,25.0
+zeroshot,1,Quality adaptive weights,Backpack,c2,c3,14.0,42.857142857142854
+zeroshot,1,Quality adaptive weights,Normal walking,c2,c4,96.0,71.875
+zeroshot,1,Quality adaptive weights,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot,1,Quality adaptive weights,Backpack,c2,c4,14.0,78.57142857142857
+zeroshot,1,Quality adaptive weights,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot,1,Quality adaptive weights,Changed clothes,c3,c1,24.0,62.5
+zeroshot,1,Quality adaptive weights,Backpack,c3,c1,14.0,71.42857142857143
+zeroshot,1,Quality adaptive weights,Normal walking,c3,c2,96.0,64.58333333333333
+zeroshot,1,Quality adaptive weights,Changed clothes,c3,c2,24.0,66.66666666666667
+zeroshot,1,Quality adaptive weights,Backpack,c3,c2,14.0,42.857142857142854
+zeroshot,1,Quality adaptive weights,Normal walking,c3,c4,96.0,62.5
+zeroshot,1,Quality adaptive weights,Changed clothes,c3,c4,24.0,37.5
+zeroshot,1,Quality adaptive weights,Backpack,c3,c4,14.0,64.28571428571429
+zeroshot,1,Quality adaptive weights,Normal walking,c4,c1,96.0,47.916666666666664
+zeroshot,1,Quality adaptive weights,Changed clothes,c4,c1,24.0,29.166666666666668
+zeroshot,1,Quality adaptive weights,Backpack,c4,c1,14.0,28.571428571428573
+zeroshot,1,Quality adaptive weights,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot,1,Quality adaptive weights,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot,1,Quality adaptive weights,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot,1,Quality adaptive weights,Normal walking,c4,c3,96.0,33.333333333333336
+zeroshot,1,Quality adaptive weights,Changed clothes,c4,c3,24.0,41.666666666666664
+zeroshot,1,Quality adaptive weights,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot,2,Matched single cameras,Normal walking,c1,c2+c3,96.0,69.79166666666667
+zeroshot,2,Matched single cameras,Changed clothes,c1,c2+c3,24.0,56.25
+zeroshot,2,Matched single cameras,Backpack,c1,c2+c3,14.0,42.857142857142854
+zeroshot,2,Matched single cameras,Normal walking,c1,c2+c4,96.0,53.645833333333336
+zeroshot,2,Matched single cameras,Changed clothes,c1,c2+c4,24.0,22.916666666666668
+zeroshot,2,Matched single cameras,Backpack,c1,c2+c4,14.0,25.0
+zeroshot,2,Matched single cameras,Normal walking,c1,c3+c4,96.0,75.52083333333333
+zeroshot,2,Matched single cameras,Changed clothes,c1,c3+c4,24.0,45.833333333333336
+zeroshot,2,Matched single cameras,Backpack,c1,c3+c4,14.0,53.57142857142857
+zeroshot,2,Matched single cameras,Normal walking,c2,c1+c3,96.0,30.729166666666668
+zeroshot,2,Matched single cameras,Changed clothes,c2,c1+c3,24.0,18.75
+zeroshot,2,Matched single cameras,Backpack,c2,c1+c3,14.0,39.285714285714285
+zeroshot,2,Matched single cameras,Normal walking,c2,c1+c4,96.0,51.5625
+zeroshot,2,Matched single cameras,Changed clothes,c2,c1+c4,24.0,29.166666666666668
+zeroshot,2,Matched single cameras,Backpack,c2,c1+c4,14.0,57.142857142857146
+zeroshot,2,Matched single cameras,Normal walking,c2,c3+c4,96.0,51.041666666666664
+zeroshot,2,Matched single cameras,Changed clothes,c2,c3+c4,24.0,35.416666666666664
+zeroshot,2,Matched single cameras,Backpack,c2,c3+c4,14.0,60.714285714285715
+zeroshot,2,Matched single cameras,Normal walking,c3,c1+c2,96.0,78.64583333333333
+zeroshot,2,Matched single cameras,Changed clothes,c3,c1+c2,24.0,64.58333333333333
+zeroshot,2,Matched single cameras,Backpack,c3,c1+c2,14.0,57.142857142857146
+zeroshot,2,Matched single cameras,Normal walking,c3,c1+c4,96.0,77.60416666666667
+zeroshot,2,Matched single cameras,Changed clothes,c3,c1+c4,24.0,50.0
+zeroshot,2,Matched single cameras,Backpack,c3,c1+c4,14.0,67.85714285714286
+zeroshot,2,Matched single cameras,Normal walking,c3,c2+c4,96.0,63.541666666666664
+zeroshot,2,Matched single cameras,Changed clothes,c3,c2+c4,24.0,52.083333333333336
+zeroshot,2,Matched single cameras,Backpack,c3,c2+c4,14.0,53.57142857142857
+zeroshot,2,Matched single cameras,Normal walking,c4,c1+c2,96.0,65.10416666666667
+zeroshot,2,Matched single cameras,Changed clothes,c4,c1+c2,24.0,47.916666666666664
+zeroshot,2,Matched single cameras,Backpack,c4,c1+c2,14.0,57.142857142857146
+zeroshot,2,Matched single cameras,Normal walking,c4,c1+c3,96.0,40.625
+zeroshot,2,Matched single cameras,Changed clothes,c4,c1+c3,24.0,35.416666666666664
+zeroshot,2,Matched single cameras,Backpack,c4,c1+c3,14.0,35.714285714285715
+zeroshot,2,Matched single cameras,Normal walking,c4,c2+c3,96.0,57.8125
+zeroshot,2,Matched single cameras,Changed clothes,c4,c2+c3,24.0,54.166666666666664
+zeroshot,2,Matched single cameras,Backpack,c4,c2+c3,14.0,64.28571428571429
+zeroshot,2,Equal embeddings,Normal walking,c1,c2+c3,96.0,84.375
+zeroshot,2,Equal embeddings,Changed clothes,c1,c2+c3,24.0,58.333333333333336
+zeroshot,2,Equal embeddings,Backpack,c1,c2+c3,14.0,64.28571428571429
+zeroshot,2,Equal embeddings,Normal walking,c1,c2+c4,96.0,61.458333333333336
+zeroshot,2,Equal embeddings,Changed clothes,c1,c2+c4,24.0,33.333333333333336
+zeroshot,2,Equal embeddings,Backpack,c1,c2+c4,14.0,21.428571428571427
+zeroshot,2,Equal embeddings,Normal walking,c1,c3+c4,96.0,91.66666666666667
+zeroshot,2,Equal embeddings,Changed clothes,c1,c3+c4,24.0,54.166666666666664
+zeroshot,2,Equal embeddings,Backpack,c1,c3+c4,14.0,71.42857142857143
+zeroshot,2,Equal embeddings,Normal walking,c2,c1+c3,96.0,29.166666666666668
+zeroshot,2,Equal embeddings,Changed clothes,c2,c1+c3,24.0,16.666666666666668
+zeroshot,2,Equal embeddings,Backpack,c2,c1+c3,14.0,42.857142857142854
+zeroshot,2,Equal embeddings,Normal walking,c2,c1+c4,96.0,63.541666666666664
+zeroshot,2,Equal embeddings,Changed clothes,c2,c1+c4,24.0,33.333333333333336
+zeroshot,2,Equal embeddings,Backpack,c2,c1+c4,14.0,78.57142857142857
+zeroshot,2,Equal embeddings,Normal walking,c2,c3+c4,96.0,63.541666666666664
+zeroshot,2,Equal embeddings,Changed clothes,c2,c3+c4,24.0,37.5
+zeroshot,2,Equal embeddings,Backpack,c2,c3+c4,14.0,71.42857142857143
+zeroshot,2,Equal embeddings,Normal walking,c3,c1+c2,96.0,94.79166666666667
+zeroshot,2,Equal embeddings,Changed clothes,c3,c1+c2,24.0,79.16666666666667
+zeroshot,2,Equal embeddings,Backpack,c3,c1+c2,14.0,71.42857142857143
+zeroshot,2,Equal embeddings,Normal walking,c3,c1+c4,96.0,87.5
+zeroshot,2,Equal embeddings,Changed clothes,c3,c1+c4,24.0,50.0
+zeroshot,2,Equal embeddings,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot,2,Equal embeddings,Normal walking,c3,c2+c4,96.0,70.83333333333333
+zeroshot,2,Equal embeddings,Changed clothes,c3,c2+c4,24.0,54.166666666666664
+zeroshot,2,Equal embeddings,Backpack,c3,c2+c4,14.0,50.0
+zeroshot,2,Equal embeddings,Normal walking,c4,c1+c2,96.0,77.08333333333333
+zeroshot,2,Equal embeddings,Changed clothes,c4,c1+c2,24.0,41.666666666666664
+zeroshot,2,Equal embeddings,Backpack,c4,c1+c2,14.0,71.42857142857143
+zeroshot,2,Equal embeddings,Normal walking,c4,c1+c3,96.0,41.666666666666664
+zeroshot,2,Equal embeddings,Changed clothes,c4,c1+c3,24.0,33.333333333333336
+zeroshot,2,Equal embeddings,Backpack,c4,c1+c3,14.0,28.571428571428573
+zeroshot,2,Equal embeddings,Normal walking,c4,c2+c3,96.0,72.91666666666667
+zeroshot,2,Equal embeddings,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot,2,Equal embeddings,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot,2,Equal distances,Normal walking,c1,c2+c3,96.0,87.5
+zeroshot,2,Equal distances,Changed clothes,c1,c2+c3,24.0,58.333333333333336
+zeroshot,2,Equal distances,Backpack,c1,c2+c3,14.0,71.42857142857143
+zeroshot,2,Equal distances,Normal walking,c1,c2+c4,96.0,60.416666666666664
+zeroshot,2,Equal distances,Changed clothes,c1,c2+c4,24.0,33.333333333333336
+zeroshot,2,Equal distances,Backpack,c1,c2+c4,14.0,21.428571428571427
+zeroshot,2,Equal distances,Normal walking,c1,c3+c4,96.0,93.75
+zeroshot,2,Equal distances,Changed clothes,c1,c3+c4,24.0,54.166666666666664
+zeroshot,2,Equal distances,Backpack,c1,c3+c4,14.0,71.42857142857143
+zeroshot,2,Equal distances,Normal walking,c2,c1+c3,96.0,29.166666666666668
+zeroshot,2,Equal distances,Changed clothes,c2,c1+c3,24.0,16.666666666666668
+zeroshot,2,Equal distances,Backpack,c2,c1+c3,14.0,42.857142857142854
+zeroshot,2,Equal distances,Normal walking,c2,c1+c4,96.0,65.625
+zeroshot,2,Equal distances,Changed clothes,c2,c1+c4,24.0,33.333333333333336
+zeroshot,2,Equal distances,Backpack,c2,c1+c4,14.0,78.57142857142857
+zeroshot,2,Equal distances,Normal walking,c2,c3+c4,96.0,65.625
+zeroshot,2,Equal distances,Changed clothes,c2,c3+c4,24.0,41.666666666666664
+zeroshot,2,Equal distances,Backpack,c2,c3+c4,14.0,71.42857142857143
+zeroshot,2,Equal distances,Normal walking,c3,c1+c2,96.0,94.79166666666667
+zeroshot,2,Equal distances,Changed clothes,c3,c1+c2,24.0,79.16666666666667
+zeroshot,2,Equal distances,Backpack,c3,c1+c2,14.0,71.42857142857143
+zeroshot,2,Equal distances,Normal walking,c3,c1+c4,96.0,88.54166666666667
+zeroshot,2,Equal distances,Changed clothes,c3,c1+c4,24.0,54.166666666666664
+zeroshot,2,Equal distances,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot,2,Equal distances,Normal walking,c3,c2+c4,96.0,69.79166666666667
+zeroshot,2,Equal distances,Changed clothes,c3,c2+c4,24.0,50.0
+zeroshot,2,Equal distances,Backpack,c3,c2+c4,14.0,57.142857142857146
+zeroshot,2,Equal distances,Normal walking,c4,c1+c2,96.0,78.125
+zeroshot,2,Equal distances,Changed clothes,c4,c1+c2,24.0,45.833333333333336
+zeroshot,2,Equal distances,Backpack,c4,c1+c2,14.0,78.57142857142857
+zeroshot,2,Equal distances,Normal walking,c4,c1+c3,96.0,40.625
+zeroshot,2,Equal distances,Changed clothes,c4,c1+c3,24.0,33.333333333333336
+zeroshot,2,Equal distances,Backpack,c4,c1+c3,14.0,35.714285714285715
+zeroshot,2,Equal distances,Normal walking,c4,c2+c3,96.0,73.95833333333333
+zeroshot,2,Equal distances,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot,2,Equal distances,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot,2,Fixed learned weights,Normal walking,c1,c2+c3,96.0,84.375
+zeroshot,2,Fixed learned weights,Changed clothes,c1,c2+c3,24.0,55.555554231007896
+zeroshot,2,Fixed learned weights,Backpack,c1,c2+c3,14.0,64.28571428571429
+zeroshot,2,Fixed learned weights,Normal walking,c1,c2+c4,96.0,58.68055820465088
+zeroshot,2,Fixed learned weights,Changed clothes,c1,c2+c4,24.0,33.333333333333336
+zeroshot,2,Fixed learned weights,Backpack,c1,c2+c4,14.0,19.047619615282333
+zeroshot,2,Fixed learned weights,Normal walking,c1,c3+c4,96.0,91.66666666666667
+zeroshot,2,Fixed learned weights,Changed clothes,c1,c3+c4,24.0,54.166666666666664
+zeroshot,2,Fixed learned weights,Backpack,c1,c3+c4,14.0,71.42857142857143
+zeroshot,2,Fixed learned weights,Normal walking,c2,c1+c3,96.0,30.208333333333332
+zeroshot,2,Fixed learned weights,Changed clothes,c2,c1+c3,24.0,16.666666666666668
+zeroshot,2,Fixed learned weights,Backpack,c2,c1+c3,14.0,42.857142857142854
+zeroshot,2,Fixed learned weights,Normal walking,c2,c1+c4,96.0,63.541670640309654
+zeroshot,2,Fixed learned weights,Changed clothes,c2,c1+c4,24.0,31.944445768992107
+zeroshot,2,Fixed learned weights,Backpack,c2,c1+c4,14.0,78.57142857142857
+zeroshot,2,Fixed learned weights,Normal walking,c2,c3+c4,96.0,62.15277512868246
+zeroshot,2,Fixed learned weights,Changed clothes,c2,c3+c4,24.0,37.5
+zeroshot,2,Fixed learned weights,Backpack,c2,c3+c4,14.0,64.28571428571429
+zeroshot,2,Fixed learned weights,Normal walking,c3,c1+c2,96.0,94.44444974263509
+zeroshot,2,Fixed learned weights,Changed clothes,c3,c1+c2,24.0,75.0
+zeroshot,2,Fixed learned weights,Backpack,c3,c1+c2,14.0,71.42857142857143
+zeroshot,2,Fixed learned weights,Normal walking,c3,c1+c4,96.0,87.5
+zeroshot,2,Fixed learned weights,Changed clothes,c3,c1+c4,24.0,50.0
+zeroshot,2,Fixed learned weights,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot,2,Fixed learned weights,Normal walking,c3,c2+c4,96.0,69.09722487131755
+zeroshot,2,Fixed learned weights,Changed clothes,c3,c2+c4,24.0,56.944445768992104
+zeroshot,2,Fixed learned weights,Backpack,c3,c2+c4,14.0,50.0
+zeroshot,2,Fixed learned weights,Normal walking,c4,c1+c2,96.0,77.08333333333333
+zeroshot,2,Fixed learned weights,Changed clothes,c4,c1+c2,24.0,44.44444179534912
+zeroshot,2,Fixed learned weights,Backpack,c4,c1+c2,14.0,71.42857142857143
+zeroshot,2,Fixed learned weights,Normal walking,c4,c1+c3,96.0,39.930554231007896
+zeroshot,2,Fixed learned weights,Changed clothes,c4,c1+c3,24.0,33.333333333333336
+zeroshot,2,Fixed learned weights,Backpack,c4,c1+c3,14.0,40.47618934086391
+zeroshot,2,Fixed learned weights,Normal walking,c4,c2+c3,96.0,72.22222487131755
+zeroshot,2,Fixed learned weights,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot,2,Fixed learned weights,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot,2,Quality adaptive weights,Normal walking,c1,c2+c3,96.0,85.06944974263509
+zeroshot,2,Quality adaptive weights,Changed clothes,c1,c2+c3,24.0,70.83333333333333
+zeroshot,2,Quality adaptive weights,Backpack,c1,c2+c3,14.0,64.28571428571429
+zeroshot,2,Quality adaptive weights,Normal walking,c1,c2+c4,96.0,59.72222487131754
+zeroshot,2,Quality adaptive weights,Changed clothes,c1,c2+c4,24.0,33.333333333333336
+zeroshot,2,Quality adaptive weights,Backpack,c1,c2+c4,14.0,26.190475055149623
+zeroshot,2,Quality adaptive weights,Normal walking,c1,c3+c4,96.0,90.97221692403157
+zeroshot,2,Quality adaptive weights,Changed clothes,c1,c3+c4,24.0,66.66666666666667
+zeroshot,2,Quality adaptive weights,Backpack,c1,c3+c4,14.0,61.90476417541504
+zeroshot,2,Quality adaptive weights,Normal walking,c2,c1+c3,96.0,29.166666666666668
+zeroshot,2,Quality adaptive weights,Changed clothes,c2,c1+c3,24.0,18.055554231007893
+zeroshot,2,Quality adaptive weights,Backpack,c2,c1+c3,14.0,42.857142857142854
+zeroshot,2,Quality adaptive weights,Normal walking,c2,c1+c4,96.0,62.5
+zeroshot,2,Quality adaptive weights,Changed clothes,c2,c1+c4,24.0,37.5
+zeroshot,2,Quality adaptive weights,Backpack,c2,c1+c4,14.0,78.57142857142857
+zeroshot,2,Quality adaptive weights,Normal walking,c2,c3+c4,96.0,65.97222487131755
+zeroshot,2,Quality adaptive weights,Changed clothes,c2,c3+c4,24.0,37.5
+zeroshot,2,Quality adaptive weights,Backpack,c2,c3+c4,14.0,73.80952835083008
+zeroshot,2,Quality adaptive weights,Normal walking,c3,c1+c2,96.0,94.79166666666667
+zeroshot,2,Quality adaptive weights,Changed clothes,c3,c1+c2,24.0,79.16666666666667
+zeroshot,2,Quality adaptive weights,Backpack,c3,c1+c2,14.0,71.42857142857143
+zeroshot,2,Quality adaptive weights,Normal walking,c3,c1+c4,96.0,89.58333333333333
+zeroshot,2,Quality adaptive weights,Changed clothes,c3,c1+c4,24.0,58.333333333333336
+zeroshot,2,Quality adaptive weights,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot,2,Quality adaptive weights,Normal walking,c3,c2+c4,96.0,67.36111640930176
+zeroshot,2,Quality adaptive weights,Changed clothes,c3,c2+c4,24.0,66.66666666666667
+zeroshot,2,Quality adaptive weights,Backpack,c3,c2+c4,14.0,57.142857142857146
+zeroshot,2,Quality adaptive weights,Normal walking,c4,c1+c2,96.0,76.73611640930176
+zeroshot,2,Quality adaptive weights,Changed clothes,c4,c1+c2,24.0,51.388891537984215
+zeroshot,2,Quality adaptive weights,Backpack,c4,c1+c2,14.0,71.42857142857143
+zeroshot,2,Quality adaptive weights,Normal walking,c4,c1+c3,96.0,41.319445768992104
+zeroshot,2,Quality adaptive weights,Changed clothes,c4,c1+c3,24.0,33.333333333333336
+zeroshot,2,Quality adaptive weights,Backpack,c4,c1+c3,14.0,28.571428571428573
+zeroshot,2,Quality adaptive weights,Normal walking,c4,c2+c3,96.0,71.875
+zeroshot,2,Quality adaptive weights,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot,2,Quality adaptive weights,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot,3,Matched single cameras,Normal walking,c1,c2+c3+c4,96.0,66.31944974263509
+zeroshot,3,Matched single cameras,Changed clothes,c1,c2+c3+c4,24.0,41.666666666666664
+zeroshot,3,Matched single cameras,Backpack,c1,c2+c3+c4,14.0,40.47618934086391
+zeroshot,3,Matched single cameras,Normal walking,c2,c1+c3+c4,96.0,44.444445768992104
+zeroshot,3,Matched single cameras,Changed clothes,c2,c1+c3+c4,24.0,27.777777115503948
+zeroshot,3,Matched single cameras,Backpack,c2,c1+c3+c4,14.0,52.38095351627895
+zeroshot,3,Matched single cameras,Normal walking,c3,c1+c2+c4,96.0,73.26389153798421
+zeroshot,3,Matched single cameras,Changed clothes,c3,c1+c2+c4,24.0,55.55555820465088
+zeroshot,3,Matched single cameras,Backpack,c3,c1+c2+c4,14.0,59.52381406511579
+zeroshot,3,Matched single cameras,Normal walking,c4,c1+c2+c3,96.0,54.513891537984215
+zeroshot,3,Matched single cameras,Changed clothes,c4,c1+c2+c3,24.0,45.833333333333336
+zeroshot,3,Matched single cameras,Backpack,c4,c1+c2+c3,14.0,52.38095351627895
+zeroshot,3,Equal embeddings,Normal walking,c1,c2+c3+c4,96.0,87.5
+zeroshot,3,Equal embeddings,Changed clothes,c1,c2+c3+c4,24.0,50.0
+zeroshot,3,Equal embeddings,Backpack,c1,c2+c3+c4,14.0,57.142857142857146
+zeroshot,3,Equal embeddings,Normal walking,c2,c1+c3+c4,96.0,55.208333333333336
+zeroshot,3,Equal embeddings,Changed clothes,c2,c1+c3+c4,24.0,29.166666666666668
+zeroshot,3,Equal embeddings,Backpack,c2,c1+c3+c4,14.0,64.28571428571429
+zeroshot,3,Equal embeddings,Normal walking,c3,c1+c2+c4,96.0,89.58333333333333
+zeroshot,3,Equal embeddings,Changed clothes,c3,c1+c2+c4,24.0,62.5
+zeroshot,3,Equal embeddings,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot,3,Equal embeddings,Normal walking,c4,c1+c2+c3,96.0,70.83333333333333
+zeroshot,3,Equal embeddings,Changed clothes,c4,c1+c2+c3,24.0,41.666666666666664
+zeroshot,3,Equal embeddings,Backpack,c4,c1+c2+c3,14.0,64.28571428571429
+zeroshot,3,Equal distances,Normal walking,c1,c2+c3+c4,96.0,87.5
+zeroshot,3,Equal distances,Changed clothes,c1,c2+c3+c4,24.0,54.166666666666664
+zeroshot,3,Equal distances,Backpack,c1,c2+c3+c4,14.0,57.142857142857146
+zeroshot,3,Equal distances,Normal walking,c2,c1+c3+c4,96.0,59.375
+zeroshot,3,Equal distances,Changed clothes,c2,c1+c3+c4,24.0,29.166666666666668
+zeroshot,3,Equal distances,Backpack,c2,c1+c3+c4,14.0,64.28571428571429
+zeroshot,3,Equal distances,Normal walking,c3,c1+c2+c4,96.0,90.625
+zeroshot,3,Equal distances,Changed clothes,c3,c1+c2+c4,24.0,58.333333333333336
+zeroshot,3,Equal distances,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot,3,Equal distances,Normal walking,c4,c1+c2+c3,96.0,75.0
+zeroshot,3,Equal distances,Changed clothes,c4,c1+c2+c3,24.0,45.833333333333336
+zeroshot,3,Equal distances,Backpack,c4,c1+c2+c3,14.0,85.71428571428571
+zeroshot,3,Fixed learned weights,Normal walking,c1,c2+c3+c4,96.0,87.5
+zeroshot,3,Fixed learned weights,Changed clothes,c1,c2+c3+c4,24.0,52.77777512868246
+zeroshot,3,Fixed learned weights,Backpack,c1,c2+c3+c4,14.0,54.76190703255789
+zeroshot,3,Fixed learned weights,Normal walking,c2,c1+c3+c4,96.0,54.861108462015785
+zeroshot,3,Fixed learned weights,Changed clothes,c2,c1+c3+c4,24.0,25.0
+zeroshot,3,Fixed learned weights,Backpack,c2,c1+c3+c4,14.0,59.52381406511579
+zeroshot,3,Fixed learned weights,Normal walking,c3,c1+c2+c4,96.0,88.54166666666667
+zeroshot,3,Fixed learned weights,Changed clothes,c3,c1+c2+c4,24.0,68.05555025736491
+zeroshot,3,Fixed learned weights,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot,3,Fixed learned weights,Normal walking,c4,c1+c2+c3,96.0,72.22222487131755
+zeroshot,3,Fixed learned weights,Changed clothes,c4,c1+c2+c3,24.0,44.44444179534912
+zeroshot,3,Fixed learned weights,Backpack,c4,c1+c2+c3,14.0,69.04761450631278
+zeroshot,3,Quality adaptive weights,Normal walking,c1,c2+c3+c4,96.0,84.72221692403157
+zeroshot,3,Quality adaptive weights,Changed clothes,c1,c2+c3+c4,24.0,58.333333333333336
+zeroshot,3,Quality adaptive weights,Backpack,c1,c2+c3+c4,14.0,57.142857142857146
+zeroshot,3,Quality adaptive weights,Normal walking,c2,c1+c3+c4,96.0,57.986112435658775
+zeroshot,3,Quality adaptive weights,Changed clothes,c2,c1+c3+c4,24.0,29.166664679845173
+zeroshot,3,Quality adaptive weights,Backpack,c2,c1+c3+c4,14.0,66.66667120797294
+zeroshot,3,Quality adaptive weights,Normal walking,c3,c1+c2+c4,96.0,89.93055025736491
+zeroshot,3,Quality adaptive weights,Changed clothes,c3,c1+c2+c4,24.0,72.22221692403157
+zeroshot,3,Quality adaptive weights,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot,3,Quality adaptive weights,Normal walking,c4,c1+c2+c3,96.0,71.52778307596843
+zeroshot,3,Quality adaptive weights,Changed clothes,c4,c1+c2+c3,24.0,50.0
+zeroshot,3,Quality adaptive weights,Backpack,c4,c1+c2+c3,14.0,69.04761450631278
+zeroshot013,1,Matched single cameras,Normal walking,c1,c2,96.0,64.58333333333333
+zeroshot013,1,Matched single cameras,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot013,1,Matched single cameras,Backpack,c1,c2,14.0,35.714285714285715
+zeroshot013,1,Matched single cameras,Normal walking,c1,c3,96.0,96.875
+zeroshot013,1,Matched single cameras,Changed clothes,c1,c3,24.0,75.0
+zeroshot013,1,Matched single cameras,Backpack,c1,c3,14.0,78.57142857142857
+zeroshot013,1,Matched single cameras,Normal walking,c1,c4,96.0,66.66666666666667
+zeroshot013,1,Matched single cameras,Changed clothes,c1,c4,24.0,16.666666666666668
+zeroshot013,1,Matched single cameras,Backpack,c1,c4,14.0,50.0
+zeroshot013,1,Matched single cameras,Normal walking,c2,c1,96.0,35.416666666666664
+zeroshot013,1,Matched single cameras,Changed clothes,c2,c1,24.0,8.333333333333334
+zeroshot013,1,Matched single cameras,Backpack,c2,c1,14.0,57.142857142857146
+zeroshot013,1,Matched single cameras,Normal walking,c2,c3,96.0,25.0
+zeroshot013,1,Matched single cameras,Changed clothes,c2,c3,24.0,16.666666666666668
+zeroshot013,1,Matched single cameras,Backpack,c2,c3,14.0,35.714285714285715
+zeroshot013,1,Matched single cameras,Normal walking,c2,c4,96.0,65.625
+zeroshot013,1,Matched single cameras,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot013,1,Matched single cameras,Backpack,c2,c4,14.0,85.71428571428571
+zeroshot013,1,Matched single cameras,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot013,1,Matched single cameras,Changed clothes,c3,c1,24.0,75.0
+zeroshot013,1,Matched single cameras,Backpack,c3,c1,14.0,78.57142857142857
+zeroshot013,1,Matched single cameras,Normal walking,c3,c2,96.0,76.04166666666667
+zeroshot013,1,Matched single cameras,Changed clothes,c3,c2,24.0,50.0
+zeroshot013,1,Matched single cameras,Backpack,c3,c2,14.0,64.28571428571429
+zeroshot013,1,Matched single cameras,Normal walking,c3,c4,96.0,73.95833333333333
+zeroshot013,1,Matched single cameras,Changed clothes,c3,c4,24.0,50.0
+zeroshot013,1,Matched single cameras,Backpack,c3,c4,14.0,71.42857142857143
+zeroshot013,1,Matched single cameras,Normal walking,c4,c1,96.0,45.833333333333336
+zeroshot013,1,Matched single cameras,Changed clothes,c4,c1,24.0,33.333333333333336
+zeroshot013,1,Matched single cameras,Backpack,c4,c1,14.0,57.142857142857146
+zeroshot013,1,Matched single cameras,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot013,1,Matched single cameras,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot013,1,Matched single cameras,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot013,1,Matched single cameras,Normal walking,c4,c3,96.0,39.583333333333336
+zeroshot013,1,Matched single cameras,Changed clothes,c4,c3,24.0,37.5
+zeroshot013,1,Matched single cameras,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot013,1,Equal embeddings,Normal walking,c1,c2,96.0,64.58333333333333
+zeroshot013,1,Equal embeddings,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot013,1,Equal embeddings,Backpack,c1,c2,14.0,35.714285714285715
+zeroshot013,1,Equal embeddings,Normal walking,c1,c3,96.0,96.875
+zeroshot013,1,Equal embeddings,Changed clothes,c1,c3,24.0,75.0
+zeroshot013,1,Equal embeddings,Backpack,c1,c3,14.0,78.57142857142857
+zeroshot013,1,Equal embeddings,Normal walking,c1,c4,96.0,66.66666666666667
+zeroshot013,1,Equal embeddings,Changed clothes,c1,c4,24.0,16.666666666666668
+zeroshot013,1,Equal embeddings,Backpack,c1,c4,14.0,50.0
+zeroshot013,1,Equal embeddings,Normal walking,c2,c1,96.0,35.416666666666664
+zeroshot013,1,Equal embeddings,Changed clothes,c2,c1,24.0,8.333333333333334
+zeroshot013,1,Equal embeddings,Backpack,c2,c1,14.0,57.142857142857146
+zeroshot013,1,Equal embeddings,Normal walking,c2,c3,96.0,25.0
+zeroshot013,1,Equal embeddings,Changed clothes,c2,c3,24.0,16.666666666666668
+zeroshot013,1,Equal embeddings,Backpack,c2,c3,14.0,35.714285714285715
+zeroshot013,1,Equal embeddings,Normal walking,c2,c4,96.0,65.625
+zeroshot013,1,Equal embeddings,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot013,1,Equal embeddings,Backpack,c2,c4,14.0,85.71428571428571
+zeroshot013,1,Equal embeddings,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot013,1,Equal embeddings,Changed clothes,c3,c1,24.0,75.0
+zeroshot013,1,Equal embeddings,Backpack,c3,c1,14.0,78.57142857142857
+zeroshot013,1,Equal embeddings,Normal walking,c3,c2,96.0,76.04166666666667
+zeroshot013,1,Equal embeddings,Changed clothes,c3,c2,24.0,50.0
+zeroshot013,1,Equal embeddings,Backpack,c3,c2,14.0,64.28571428571429
+zeroshot013,1,Equal embeddings,Normal walking,c3,c4,96.0,73.95833333333333
+zeroshot013,1,Equal embeddings,Changed clothes,c3,c4,24.0,50.0
+zeroshot013,1,Equal embeddings,Backpack,c3,c4,14.0,71.42857142857143
+zeroshot013,1,Equal embeddings,Normal walking,c4,c1,96.0,45.833333333333336
+zeroshot013,1,Equal embeddings,Changed clothes,c4,c1,24.0,33.333333333333336
+zeroshot013,1,Equal embeddings,Backpack,c4,c1,14.0,57.142857142857146
+zeroshot013,1,Equal embeddings,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot013,1,Equal embeddings,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot013,1,Equal embeddings,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot013,1,Equal embeddings,Normal walking,c4,c3,96.0,39.583333333333336
+zeroshot013,1,Equal embeddings,Changed clothes,c4,c3,24.0,37.5
+zeroshot013,1,Equal embeddings,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot013,1,Equal distances,Normal walking,c1,c2,96.0,64.58333333333333
+zeroshot013,1,Equal distances,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot013,1,Equal distances,Backpack,c1,c2,14.0,35.714285714285715
+zeroshot013,1,Equal distances,Normal walking,c1,c3,96.0,96.875
+zeroshot013,1,Equal distances,Changed clothes,c1,c3,24.0,75.0
+zeroshot013,1,Equal distances,Backpack,c1,c3,14.0,78.57142857142857
+zeroshot013,1,Equal distances,Normal walking,c1,c4,96.0,66.66666666666667
+zeroshot013,1,Equal distances,Changed clothes,c1,c4,24.0,16.666666666666668
+zeroshot013,1,Equal distances,Backpack,c1,c4,14.0,50.0
+zeroshot013,1,Equal distances,Normal walking,c2,c1,96.0,35.416666666666664
+zeroshot013,1,Equal distances,Changed clothes,c2,c1,24.0,8.333333333333334
+zeroshot013,1,Equal distances,Backpack,c2,c1,14.0,57.142857142857146
+zeroshot013,1,Equal distances,Normal walking,c2,c3,96.0,25.0
+zeroshot013,1,Equal distances,Changed clothes,c2,c3,24.0,16.666666666666668
+zeroshot013,1,Equal distances,Backpack,c2,c3,14.0,35.714285714285715
+zeroshot013,1,Equal distances,Normal walking,c2,c4,96.0,65.625
+zeroshot013,1,Equal distances,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot013,1,Equal distances,Backpack,c2,c4,14.0,85.71428571428571
+zeroshot013,1,Equal distances,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot013,1,Equal distances,Changed clothes,c3,c1,24.0,75.0
+zeroshot013,1,Equal distances,Backpack,c3,c1,14.0,78.57142857142857
+zeroshot013,1,Equal distances,Normal walking,c3,c2,96.0,76.04166666666667
+zeroshot013,1,Equal distances,Changed clothes,c3,c2,24.0,50.0
+zeroshot013,1,Equal distances,Backpack,c3,c2,14.0,64.28571428571429
+zeroshot013,1,Equal distances,Normal walking,c3,c4,96.0,73.95833333333333
+zeroshot013,1,Equal distances,Changed clothes,c3,c4,24.0,50.0
+zeroshot013,1,Equal distances,Backpack,c3,c4,14.0,71.42857142857143
+zeroshot013,1,Equal distances,Normal walking,c4,c1,96.0,45.833333333333336
+zeroshot013,1,Equal distances,Changed clothes,c4,c1,24.0,33.333333333333336
+zeroshot013,1,Equal distances,Backpack,c4,c1,14.0,57.142857142857146
+zeroshot013,1,Equal distances,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot013,1,Equal distances,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot013,1,Equal distances,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot013,1,Equal distances,Normal walking,c4,c3,96.0,39.583333333333336
+zeroshot013,1,Equal distances,Changed clothes,c4,c3,24.0,37.5
+zeroshot013,1,Equal distances,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot013,1,Fixed learned weights,Normal walking,c1,c2,96.0,64.58333333333333
+zeroshot013,1,Fixed learned weights,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot013,1,Fixed learned weights,Backpack,c1,c2,14.0,35.714285714285715
+zeroshot013,1,Fixed learned weights,Normal walking,c1,c3,96.0,96.875
+zeroshot013,1,Fixed learned weights,Changed clothes,c1,c3,24.0,75.0
+zeroshot013,1,Fixed learned weights,Backpack,c1,c3,14.0,78.57142857142857
+zeroshot013,1,Fixed learned weights,Normal walking,c1,c4,96.0,66.66666666666667
+zeroshot013,1,Fixed learned weights,Changed clothes,c1,c4,24.0,16.666666666666668
+zeroshot013,1,Fixed learned weights,Backpack,c1,c4,14.0,50.0
+zeroshot013,1,Fixed learned weights,Normal walking,c2,c1,96.0,35.416666666666664
+zeroshot013,1,Fixed learned weights,Changed clothes,c2,c1,24.0,8.333333333333334
+zeroshot013,1,Fixed learned weights,Backpack,c2,c1,14.0,57.142857142857146
+zeroshot013,1,Fixed learned weights,Normal walking,c2,c3,96.0,25.0
+zeroshot013,1,Fixed learned weights,Changed clothes,c2,c3,24.0,16.666666666666668
+zeroshot013,1,Fixed learned weights,Backpack,c2,c3,14.0,35.714285714285715
+zeroshot013,1,Fixed learned weights,Normal walking,c2,c4,96.0,65.625
+zeroshot013,1,Fixed learned weights,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot013,1,Fixed learned weights,Backpack,c2,c4,14.0,85.71428571428571
+zeroshot013,1,Fixed learned weights,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot013,1,Fixed learned weights,Changed clothes,c3,c1,24.0,75.0
+zeroshot013,1,Fixed learned weights,Backpack,c3,c1,14.0,78.57142857142857
+zeroshot013,1,Fixed learned weights,Normal walking,c3,c2,96.0,76.04166666666667
+zeroshot013,1,Fixed learned weights,Changed clothes,c3,c2,24.0,50.0
+zeroshot013,1,Fixed learned weights,Backpack,c3,c2,14.0,64.28571428571429
+zeroshot013,1,Fixed learned weights,Normal walking,c3,c4,96.0,73.95833333333333
+zeroshot013,1,Fixed learned weights,Changed clothes,c3,c4,24.0,50.0
+zeroshot013,1,Fixed learned weights,Backpack,c3,c4,14.0,71.42857142857143
+zeroshot013,1,Fixed learned weights,Normal walking,c4,c1,96.0,45.833333333333336
+zeroshot013,1,Fixed learned weights,Changed clothes,c4,c1,24.0,33.333333333333336
+zeroshot013,1,Fixed learned weights,Backpack,c4,c1,14.0,57.142857142857146
+zeroshot013,1,Fixed learned weights,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot013,1,Fixed learned weights,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot013,1,Fixed learned weights,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot013,1,Fixed learned weights,Normal walking,c4,c3,96.0,39.583333333333336
+zeroshot013,1,Fixed learned weights,Changed clothes,c4,c3,24.0,37.5
+zeroshot013,1,Fixed learned weights,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot013,1,Quality adaptive weights,Normal walking,c1,c2,96.0,64.58333333333333
+zeroshot013,1,Quality adaptive weights,Changed clothes,c1,c2,24.0,33.333333333333336
+zeroshot013,1,Quality adaptive weights,Backpack,c1,c2,14.0,35.714285714285715
+zeroshot013,1,Quality adaptive weights,Normal walking,c1,c3,96.0,96.875
+zeroshot013,1,Quality adaptive weights,Changed clothes,c1,c3,24.0,75.0
+zeroshot013,1,Quality adaptive weights,Backpack,c1,c3,14.0,78.57142857142857
+zeroshot013,1,Quality adaptive weights,Normal walking,c1,c4,96.0,66.66666666666667
+zeroshot013,1,Quality adaptive weights,Changed clothes,c1,c4,24.0,16.666666666666668
+zeroshot013,1,Quality adaptive weights,Backpack,c1,c4,14.0,50.0
+zeroshot013,1,Quality adaptive weights,Normal walking,c2,c1,96.0,35.416666666666664
+zeroshot013,1,Quality adaptive weights,Changed clothes,c2,c1,24.0,8.333333333333334
+zeroshot013,1,Quality adaptive weights,Backpack,c2,c1,14.0,57.142857142857146
+zeroshot013,1,Quality adaptive weights,Normal walking,c2,c3,96.0,25.0
+zeroshot013,1,Quality adaptive weights,Changed clothes,c2,c3,24.0,16.666666666666668
+zeroshot013,1,Quality adaptive weights,Backpack,c2,c3,14.0,35.714285714285715
+zeroshot013,1,Quality adaptive weights,Normal walking,c2,c4,96.0,65.625
+zeroshot013,1,Quality adaptive weights,Changed clothes,c2,c4,24.0,45.833333333333336
+zeroshot013,1,Quality adaptive weights,Backpack,c2,c4,14.0,85.71428571428571
+zeroshot013,1,Quality adaptive weights,Normal walking,c3,c1,96.0,92.70833333333333
+zeroshot013,1,Quality adaptive weights,Changed clothes,c3,c1,24.0,75.0
+zeroshot013,1,Quality adaptive weights,Backpack,c3,c1,14.0,78.57142857142857
+zeroshot013,1,Quality adaptive weights,Normal walking,c3,c2,96.0,76.04166666666667
+zeroshot013,1,Quality adaptive weights,Changed clothes,c3,c2,24.0,50.0
+zeroshot013,1,Quality adaptive weights,Backpack,c3,c2,14.0,64.28571428571429
+zeroshot013,1,Quality adaptive weights,Normal walking,c3,c4,96.0,73.95833333333333
+zeroshot013,1,Quality adaptive weights,Changed clothes,c3,c4,24.0,50.0
+zeroshot013,1,Quality adaptive weights,Backpack,c3,c4,14.0,71.42857142857143
+zeroshot013,1,Quality adaptive weights,Normal walking,c4,c1,96.0,45.833333333333336
+zeroshot013,1,Quality adaptive weights,Changed clothes,c4,c1,24.0,33.333333333333336
+zeroshot013,1,Quality adaptive weights,Backpack,c4,c1,14.0,57.142857142857146
+zeroshot013,1,Quality adaptive weights,Normal walking,c4,c2,96.0,82.29166666666667
+zeroshot013,1,Quality adaptive weights,Changed clothes,c4,c2,24.0,66.66666666666667
+zeroshot013,1,Quality adaptive weights,Backpack,c4,c2,14.0,85.71428571428571
+zeroshot013,1,Quality adaptive weights,Normal walking,c4,c3,96.0,39.583333333333336
+zeroshot013,1,Quality adaptive weights,Changed clothes,c4,c3,24.0,37.5
+zeroshot013,1,Quality adaptive weights,Backpack,c4,c3,14.0,42.857142857142854
+zeroshot013,2,Matched single cameras,Normal walking,c1,c2+c3,96.0,80.72916666666667
+zeroshot013,2,Matched single cameras,Changed clothes,c1,c2+c3,24.0,54.166666666666664
+zeroshot013,2,Matched single cameras,Backpack,c1,c2+c3,14.0,57.142857142857146
+zeroshot013,2,Matched single cameras,Normal walking,c1,c2+c4,96.0,65.625
+zeroshot013,2,Matched single cameras,Changed clothes,c1,c2+c4,24.0,25.0
+zeroshot013,2,Matched single cameras,Backpack,c1,c2+c4,14.0,42.857142857142854
+zeroshot013,2,Matched single cameras,Normal walking,c1,c3+c4,96.0,81.77083333333333
+zeroshot013,2,Matched single cameras,Changed clothes,c1,c3+c4,24.0,45.833333333333336
+zeroshot013,2,Matched single cameras,Backpack,c1,c3+c4,14.0,64.28571428571429
+zeroshot013,2,Matched single cameras,Normal walking,c2,c1+c3,96.0,30.208333333333332
+zeroshot013,2,Matched single cameras,Changed clothes,c2,c1+c3,24.0,12.5
+zeroshot013,2,Matched single cameras,Backpack,c2,c1+c3,14.0,46.42857142857143
+zeroshot013,2,Matched single cameras,Normal walking,c2,c1+c4,96.0,50.520833333333336
+zeroshot013,2,Matched single cameras,Changed clothes,c2,c1+c4,24.0,27.083333333333332
+zeroshot013,2,Matched single cameras,Backpack,c2,c1+c4,14.0,71.42857142857143
+zeroshot013,2,Matched single cameras,Normal walking,c2,c3+c4,96.0,45.3125
+zeroshot013,2,Matched single cameras,Changed clothes,c2,c3+c4,24.0,31.25
+zeroshot013,2,Matched single cameras,Backpack,c2,c3+c4,14.0,60.714285714285715
+zeroshot013,2,Matched single cameras,Normal walking,c3,c1+c2,96.0,84.375
+zeroshot013,2,Matched single cameras,Changed clothes,c3,c1+c2,24.0,62.5
+zeroshot013,2,Matched single cameras,Backpack,c3,c1+c2,14.0,71.42857142857143
+zeroshot013,2,Matched single cameras,Normal walking,c3,c1+c4,96.0,83.33333333333333
+zeroshot013,2,Matched single cameras,Changed clothes,c3,c1+c4,24.0,62.5
+zeroshot013,2,Matched single cameras,Backpack,c3,c1+c4,14.0,75.0
+zeroshot013,2,Matched single cameras,Normal walking,c3,c2+c4,96.0,75.0
+zeroshot013,2,Matched single cameras,Changed clothes,c3,c2+c4,24.0,50.0
+zeroshot013,2,Matched single cameras,Backpack,c3,c2+c4,14.0,67.85714285714286
+zeroshot013,2,Matched single cameras,Normal walking,c4,c1+c2,96.0,64.0625
+zeroshot013,2,Matched single cameras,Changed clothes,c4,c1+c2,24.0,50.0
+zeroshot013,2,Matched single cameras,Backpack,c4,c1+c2,14.0,71.42857142857143
+zeroshot013,2,Matched single cameras,Normal walking,c4,c1+c3,96.0,42.708333333333336
+zeroshot013,2,Matched single cameras,Changed clothes,c4,c1+c3,24.0,35.416666666666664
+zeroshot013,2,Matched single cameras,Backpack,c4,c1+c3,14.0,50.0
+zeroshot013,2,Matched single cameras,Normal walking,c4,c2+c3,96.0,60.9375
+zeroshot013,2,Matched single cameras,Changed clothes,c4,c2+c3,24.0,52.083333333333336
+zeroshot013,2,Matched single cameras,Backpack,c4,c2+c3,14.0,64.28571428571429
+zeroshot013,2,Equal embeddings,Normal walking,c1,c2+c3,96.0,92.70833333333333
+zeroshot013,2,Equal embeddings,Changed clothes,c1,c2+c3,24.0,45.833333333333336
+zeroshot013,2,Equal embeddings,Backpack,c1,c2+c3,14.0,85.71428571428571
+zeroshot013,2,Equal embeddings,Normal walking,c1,c2+c4,96.0,71.875
+zeroshot013,2,Equal embeddings,Changed clothes,c1,c2+c4,24.0,25.0
+zeroshot013,2,Equal embeddings,Backpack,c1,c2+c4,14.0,42.857142857142854
+zeroshot013,2,Equal embeddings,Normal walking,c1,c3+c4,96.0,94.79166666666667
+zeroshot013,2,Equal embeddings,Changed clothes,c1,c3+c4,24.0,45.833333333333336
+zeroshot013,2,Equal embeddings,Backpack,c1,c3+c4,14.0,85.71428571428571
+zeroshot013,2,Equal embeddings,Normal walking,c2,c1+c3,96.0,33.333333333333336
+zeroshot013,2,Equal embeddings,Changed clothes,c2,c1+c3,24.0,12.5
+zeroshot013,2,Equal embeddings,Backpack,c2,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Equal embeddings,Normal walking,c2,c1+c4,96.0,61.458333333333336
+zeroshot013,2,Equal embeddings,Changed clothes,c2,c1+c4,24.0,29.166666666666668
+zeroshot013,2,Equal embeddings,Backpack,c2,c1+c4,14.0,85.71428571428571
+zeroshot013,2,Equal embeddings,Normal walking,c2,c3+c4,96.0,60.416666666666664
+zeroshot013,2,Equal embeddings,Changed clothes,c2,c3+c4,24.0,29.166666666666668
+zeroshot013,2,Equal embeddings,Backpack,c2,c3+c4,14.0,78.57142857142857
+zeroshot013,2,Equal embeddings,Normal walking,c3,c1+c2,96.0,95.83333333333333
+zeroshot013,2,Equal embeddings,Changed clothes,c3,c1+c2,24.0,79.16666666666667
+zeroshot013,2,Equal embeddings,Backpack,c3,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Equal embeddings,Normal walking,c3,c1+c4,96.0,92.70833333333333
+zeroshot013,2,Equal embeddings,Changed clothes,c3,c1+c4,24.0,66.66666666666667
+zeroshot013,2,Equal embeddings,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot013,2,Equal embeddings,Normal walking,c3,c2+c4,96.0,79.16666666666667
+zeroshot013,2,Equal embeddings,Changed clothes,c3,c2+c4,24.0,54.166666666666664
+zeroshot013,2,Equal embeddings,Backpack,c3,c2+c4,14.0,71.42857142857143
+zeroshot013,2,Equal embeddings,Normal walking,c4,c1+c2,96.0,75.0
+zeroshot013,2,Equal embeddings,Changed clothes,c4,c1+c2,24.0,54.166666666666664
+zeroshot013,2,Equal embeddings,Backpack,c4,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Equal embeddings,Normal walking,c4,c1+c3,96.0,42.708333333333336
+zeroshot013,2,Equal embeddings,Changed clothes,c4,c1+c3,24.0,37.5
+zeroshot013,2,Equal embeddings,Backpack,c4,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Equal embeddings,Normal walking,c4,c2+c3,96.0,71.875
+zeroshot013,2,Equal embeddings,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot013,2,Equal embeddings,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c1,c2+c3,96.0,93.75
+zeroshot013,2,Equal distances,Changed clothes,c1,c2+c3,24.0,45.833333333333336
+zeroshot013,2,Equal distances,Backpack,c1,c2+c3,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c1,c2+c4,96.0,71.875
+zeroshot013,2,Equal distances,Changed clothes,c1,c2+c4,24.0,20.833333333333332
+zeroshot013,2,Equal distances,Backpack,c1,c2+c4,14.0,42.857142857142854
+zeroshot013,2,Equal distances,Normal walking,c1,c3+c4,96.0,95.83333333333333
+zeroshot013,2,Equal distances,Changed clothes,c1,c3+c4,24.0,45.833333333333336
+zeroshot013,2,Equal distances,Backpack,c1,c3+c4,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c2,c1+c3,96.0,33.333333333333336
+zeroshot013,2,Equal distances,Changed clothes,c2,c1+c3,24.0,12.5
+zeroshot013,2,Equal distances,Backpack,c2,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Equal distances,Normal walking,c2,c1+c4,96.0,62.5
+zeroshot013,2,Equal distances,Changed clothes,c2,c1+c4,24.0,33.333333333333336
+zeroshot013,2,Equal distances,Backpack,c2,c1+c4,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c2,c3+c4,96.0,61.458333333333336
+zeroshot013,2,Equal distances,Changed clothes,c2,c3+c4,24.0,33.333333333333336
+zeroshot013,2,Equal distances,Backpack,c2,c3+c4,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c3,c1+c2,96.0,95.83333333333333
+zeroshot013,2,Equal distances,Changed clothes,c3,c1+c2,24.0,79.16666666666667
+zeroshot013,2,Equal distances,Backpack,c3,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Equal distances,Normal walking,c3,c1+c4,96.0,92.70833333333333
+zeroshot013,2,Equal distances,Changed clothes,c3,c1+c4,24.0,66.66666666666667
+zeroshot013,2,Equal distances,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot013,2,Equal distances,Normal walking,c3,c2+c4,96.0,79.16666666666667
+zeroshot013,2,Equal distances,Changed clothes,c3,c2+c4,24.0,54.166666666666664
+zeroshot013,2,Equal distances,Backpack,c3,c2+c4,14.0,71.42857142857143
+zeroshot013,2,Equal distances,Normal walking,c4,c1+c2,96.0,73.95833333333333
+zeroshot013,2,Equal distances,Changed clothes,c4,c1+c2,24.0,54.166666666666664
+zeroshot013,2,Equal distances,Backpack,c4,c1+c2,14.0,85.71428571428571
+zeroshot013,2,Equal distances,Normal walking,c4,c1+c3,96.0,42.708333333333336
+zeroshot013,2,Equal distances,Changed clothes,c4,c1+c3,24.0,37.5
+zeroshot013,2,Equal distances,Backpack,c4,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Equal distances,Normal walking,c4,c2+c3,96.0,71.875
+zeroshot013,2,Equal distances,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot013,2,Equal distances,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot013,2,Fixed learned weights,Normal walking,c1,c2+c3,96.0,90.625
+zeroshot013,2,Fixed learned weights,Changed clothes,c1,c2+c3,24.0,45.833333333333336
+zeroshot013,2,Fixed learned weights,Backpack,c1,c2+c3,14.0,78.57142857142857
+zeroshot013,2,Fixed learned weights,Normal walking,c1,c2+c4,96.0,71.875
+zeroshot013,2,Fixed learned weights,Changed clothes,c1,c2+c4,24.0,26.38888955116272
+zeroshot013,2,Fixed learned weights,Backpack,c1,c2+c4,14.0,42.857142857142854
+zeroshot013,2,Fixed learned weights,Normal walking,c1,c3+c4,96.0,93.75
+zeroshot013,2,Fixed learned weights,Changed clothes,c1,c3+c4,24.0,45.833333333333336
+zeroshot013,2,Fixed learned weights,Backpack,c1,c3+c4,14.0,85.71428571428571
+zeroshot013,2,Fixed learned weights,Normal walking,c2,c1+c3,96.0,32.986112435658775
+zeroshot013,2,Fixed learned weights,Changed clothes,c2,c1+c3,24.0,12.5
+zeroshot013,2,Fixed learned weights,Backpack,c2,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Fixed learned weights,Normal walking,c2,c1+c4,96.0,59.375
+zeroshot013,2,Fixed learned weights,Changed clothes,c2,c1+c4,24.0,30.555554231007893
+zeroshot013,2,Fixed learned weights,Backpack,c2,c1+c4,14.0,85.71428571428571
+zeroshot013,2,Fixed learned weights,Normal walking,c2,c3+c4,96.0,60.763891537984215
+zeroshot013,2,Fixed learned weights,Changed clothes,c2,c3+c4,24.0,29.166666666666668
+zeroshot013,2,Fixed learned weights,Backpack,c2,c3+c4,14.0,78.57142857142857
+zeroshot013,2,Fixed learned weights,Normal walking,c3,c1+c2,96.0,95.83333333333333
+zeroshot013,2,Fixed learned weights,Changed clothes,c3,c1+c2,24.0,75.0
+zeroshot013,2,Fixed learned weights,Backpack,c3,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Fixed learned weights,Normal walking,c3,c1+c4,96.0,90.625
+zeroshot013,2,Fixed learned weights,Changed clothes,c3,c1+c4,24.0,59.72222487131754
+zeroshot013,2,Fixed learned weights,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot013,2,Fixed learned weights,Normal walking,c3,c2+c4,96.0,79.16666666666667
+zeroshot013,2,Fixed learned weights,Changed clothes,c3,c2+c4,24.0,54.166666666666664
+zeroshot013,2,Fixed learned weights,Backpack,c3,c2+c4,14.0,71.42857142857143
+zeroshot013,2,Fixed learned weights,Normal walking,c4,c1+c2,96.0,75.69444179534912
+zeroshot013,2,Fixed learned weights,Changed clothes,c4,c1+c2,24.0,54.166666666666664
+zeroshot013,2,Fixed learned weights,Backpack,c4,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Fixed learned weights,Normal walking,c4,c1+c3,96.0,42.013891537984215
+zeroshot013,2,Fixed learned weights,Changed clothes,c4,c1+c3,24.0,34.72222487131754
+zeroshot013,2,Fixed learned weights,Backpack,c4,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Fixed learned weights,Normal walking,c4,c2+c3,96.0,72.91666666666667
+zeroshot013,2,Fixed learned weights,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot013,2,Fixed learned weights,Backpack,c4,c2+c3,14.0,85.71428571428571
+zeroshot013,2,Quality adaptive weights,Normal walking,c1,c2+c3,96.0,91.66666666666667
+zeroshot013,2,Quality adaptive weights,Changed clothes,c1,c2+c3,24.0,50.0
+zeroshot013,2,Quality adaptive weights,Backpack,c1,c2+c3,14.0,78.57142857142857
+zeroshot013,2,Quality adaptive weights,Normal walking,c1,c2+c4,96.0,71.875
+zeroshot013,2,Quality adaptive weights,Changed clothes,c1,c2+c4,24.0,25.0
+zeroshot013,2,Quality adaptive weights,Backpack,c1,c2+c4,14.0,42.857142857142854
+zeroshot013,2,Quality adaptive weights,Normal walking,c1,c3+c4,96.0,94.79166666666667
+zeroshot013,2,Quality adaptive weights,Changed clothes,c1,c3+c4,24.0,43.055554231007896
+zeroshot013,2,Quality adaptive weights,Backpack,c1,c3+c4,14.0,78.57142857142857
+zeroshot013,2,Quality adaptive weights,Normal walking,c2,c1+c3,96.0,31.59722089767456
+zeroshot013,2,Quality adaptive weights,Changed clothes,c2,c1+c3,24.0,13.888888557751974
+zeroshot013,2,Quality adaptive weights,Backpack,c2,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Quality adaptive weights,Normal walking,c2,c1+c4,96.0,59.375
+zeroshot013,2,Quality adaptive weights,Changed clothes,c2,c1+c4,24.0,34.72222487131754
+zeroshot013,2,Quality adaptive weights,Backpack,c2,c1+c4,14.0,83.33332879202706
+zeroshot013,2,Quality adaptive weights,Normal walking,c2,c3+c4,96.0,59.72222089767456
+zeroshot013,2,Quality adaptive weights,Changed clothes,c2,c3+c4,24.0,31.944443782170612
+zeroshot013,2,Quality adaptive weights,Backpack,c2,c3+c4,14.0,78.57142857142857
+zeroshot013,2,Quality adaptive weights,Normal walking,c3,c1+c2,96.0,95.83333333333333
+zeroshot013,2,Quality adaptive weights,Changed clothes,c3,c1+c2,24.0,75.0
+zeroshot013,2,Quality adaptive weights,Backpack,c3,c1+c2,14.0,78.57142857142857
+zeroshot013,2,Quality adaptive weights,Normal walking,c3,c1+c4,96.0,92.70833333333333
+zeroshot013,2,Quality adaptive weights,Changed clothes,c3,c1+c4,24.0,62.5
+zeroshot013,2,Quality adaptive weights,Backpack,c3,c1+c4,14.0,71.42857142857143
+zeroshot013,2,Quality adaptive weights,Normal walking,c3,c2+c4,96.0,79.16666666666667
+zeroshot013,2,Quality adaptive weights,Changed clothes,c3,c2+c4,24.0,50.0
+zeroshot013,2,Quality adaptive weights,Backpack,c3,c2+c4,14.0,71.42857142857143
+zeroshot013,2,Quality adaptive weights,Normal walking,c4,c1+c2,96.0,76.04166666666667
+zeroshot013,2,Quality adaptive weights,Changed clothes,c4,c1+c2,24.0,54.166666666666664
+zeroshot013,2,Quality adaptive weights,Backpack,c4,c1+c2,14.0,85.71428571428571
+zeroshot013,2,Quality adaptive weights,Normal walking,c4,c1+c3,96.0,42.708333333333336
+zeroshot013,2,Quality adaptive weights,Changed clothes,c4,c1+c3,24.0,34.72222487131754
+zeroshot013,2,Quality adaptive weights,Backpack,c4,c1+c3,14.0,57.142857142857146
+zeroshot013,2,Quality adaptive weights,Normal walking,c4,c2+c3,96.0,72.91666666666667
+zeroshot013,2,Quality adaptive weights,Changed clothes,c4,c2+c3,24.0,66.66666666666667
+zeroshot013,2,Quality adaptive weights,Backpack,c4,c2+c3,14.0,92.85714285714286
+zeroshot013,3,Matched single cameras,Normal walking,c1,c2+c3+c4,96.0,76.04166666666667
+zeroshot013,3,Matched single cameras,Changed clothes,c1,c2+c3+c4,24.0,41.666666666666664
+zeroshot013,3,Matched single cameras,Backpack,c1,c2+c3+c4,14.0,54.76190703255789
+zeroshot013,3,Matched single cameras,Normal walking,c2,c1+c3+c4,96.0,42.013891537984215
+zeroshot013,3,Matched single cameras,Changed clothes,c2,c1+c3+c4,24.0,23.61111243565877
+zeroshot013,3,Matched single cameras,Backpack,c2,c1+c3+c4,14.0,59.52381406511579
+zeroshot013,3,Matched single cameras,Normal walking,c3,c1+c2+c4,96.0,80.90278307596843
+zeroshot013,3,Matched single cameras,Changed clothes,c3,c1+c2+c4,24.0,58.333333333333336
+zeroshot013,3,Matched single cameras,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot013,3,Matched single cameras,Normal walking,c4,c1+c2+c3,96.0,55.90277910232544
+zeroshot013,3,Matched single cameras,Changed clothes,c4,c1+c2+c3,24.0,45.833333333333336
+zeroshot013,3,Matched single cameras,Backpack,c4,c1+c2+c3,14.0,61.90476417541504
+zeroshot013,3,Equal embeddings,Normal walking,c1,c2+c3+c4,96.0,91.66666666666667
+zeroshot013,3,Equal embeddings,Changed clothes,c1,c2+c3+c4,24.0,41.666666666666664
+zeroshot013,3,Equal embeddings,Backpack,c1,c2+c3+c4,14.0,78.57142857142857
+zeroshot013,3,Equal embeddings,Normal walking,c2,c1+c3+c4,96.0,55.208333333333336
+zeroshot013,3,Equal embeddings,Changed clothes,c2,c1+c3+c4,24.0,29.166666666666668
+zeroshot013,3,Equal embeddings,Backpack,c2,c1+c3+c4,14.0,71.42857142857143
+zeroshot013,3,Equal embeddings,Normal walking,c3,c1+c2+c4,96.0,94.79166666666667
+zeroshot013,3,Equal embeddings,Changed clothes,c3,c1+c2+c4,24.0,75.0
+zeroshot013,3,Equal embeddings,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot013,3,Equal embeddings,Normal walking,c4,c1+c2+c3,96.0,67.70833333333333
+zeroshot013,3,Equal embeddings,Changed clothes,c4,c1+c2+c3,24.0,50.0
+zeroshot013,3,Equal embeddings,Backpack,c4,c1+c2+c3,14.0,71.42857142857143
+zeroshot013,3,Equal distances,Normal walking,c1,c2+c3+c4,96.0,93.75
+zeroshot013,3,Equal distances,Changed clothes,c1,c2+c3+c4,24.0,41.666666666666664
+zeroshot013,3,Equal distances,Backpack,c1,c2+c3+c4,14.0,85.71428571428571
+zeroshot013,3,Equal distances,Normal walking,c2,c1+c3+c4,96.0,58.333333333333336
+zeroshot013,3,Equal distances,Changed clothes,c2,c1+c3+c4,24.0,33.333333333333336
+zeroshot013,3,Equal distances,Backpack,c2,c1+c3+c4,14.0,78.57142857142857
+zeroshot013,3,Equal distances,Normal walking,c3,c1+c2+c4,96.0,94.79166666666667
+zeroshot013,3,Equal distances,Changed clothes,c3,c1+c2+c4,24.0,75.0
+zeroshot013,3,Equal distances,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot013,3,Equal distances,Normal walking,c4,c1+c2+c3,96.0,67.70833333333333
+zeroshot013,3,Equal distances,Changed clothes,c4,c1+c2+c3,24.0,58.333333333333336
+zeroshot013,3,Equal distances,Backpack,c4,c1+c2+c3,14.0,78.57142857142857
+zeroshot013,3,Fixed learned weights,Normal walking,c1,c2+c3+c4,96.0,90.625
+zeroshot013,3,Fixed learned weights,Changed clothes,c1,c2+c3+c4,24.0,44.44444179534912
+zeroshot013,3,Fixed learned weights,Backpack,c1,c2+c3+c4,14.0,78.57142857142857
+zeroshot013,3,Fixed learned weights,Normal walking,c2,c1+c3+c4,96.0,55.208333333333336
+zeroshot013,3,Fixed learned weights,Changed clothes,c2,c1+c3+c4,24.0,29.166666666666668
+zeroshot013,3,Fixed learned weights,Backpack,c2,c1+c3+c4,14.0,71.42857142857143
+zeroshot013,3,Fixed learned weights,Normal walking,c3,c1+c2+c4,96.0,93.40278307596843
+zeroshot013,3,Fixed learned weights,Changed clothes,c3,c1+c2+c4,24.0,70.83333333333333
+zeroshot013,3,Fixed learned weights,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot013,3,Fixed learned weights,Normal walking,c4,c1+c2+c3,96.0,68.40277512868245
+zeroshot013,3,Fixed learned weights,Changed clothes,c4,c1+c2+c3,24.0,50.0
+zeroshot013,3,Fixed learned weights,Backpack,c4,c1+c2+c3,14.0,80.95238549368722
+zeroshot013,3,Quality adaptive weights,Normal walking,c1,c2+c3+c4,96.0,89.93055025736491
+zeroshot013,3,Quality adaptive weights,Changed clothes,c1,c2+c3+c4,24.0,50.0
+zeroshot013,3,Quality adaptive weights,Backpack,c1,c2+c3+c4,14.0,78.57142857142857
+zeroshot013,3,Quality adaptive weights,Normal walking,c2,c1+c3+c4,96.0,54.513891537984215
+zeroshot013,3,Quality adaptive weights,Changed clothes,c2,c1+c3+c4,24.0,26.38888756434123
+zeroshot013,3,Quality adaptive weights,Backpack,c2,c1+c3+c4,14.0,71.42857142857143
+zeroshot013,3,Quality adaptive weights,Normal walking,c3,c1+c2+c4,96.0,94.09721692403157
+zeroshot013,3,Quality adaptive weights,Changed clothes,c3,c1+c2+c4,24.0,62.5
+zeroshot013,3,Quality adaptive weights,Backpack,c3,c1+c2+c4,14.0,71.42857142857143
+zeroshot013,3,Quality adaptive weights,Normal walking,c4,c1+c2+c3,96.0,69.79166666666667
+zeroshot013,3,Quality adaptive weights,Changed clothes,c4,c1+c2+c3,24.0,50.0
+zeroshot013,3,Quality adaptive weights,Backpack,c4,c1+c2+c3,14.0,71.42857142857143

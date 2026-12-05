@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-12-04",
+  "bulk_archives_downloaded": false,
+  "oumvlp": {
+    "verified_public_dataset_copy_found": false,
+    "huggingface_dataset_searches": {
+      "oumvlp": 0,
+      "ou-mvlp": 0
+    },
+    "kaggle_api_search": "HTTP 404; not a successful catalog search",
+    "github_mirror": "biometric-community/OU-MVLP contains docs/helpers only",
+    "huggingface_opengait_OUMVLP": "model checkpoints, not dataset",
+    "unverified_gaitset_drive": "Folder pbl4 accessible, but contents not verified as OU-MVLP"
+  },
+  "alternatives": [
+    {
+      "name": "GPJATK",
+      "source": "https://zenodo.org/records/15130800",
+      "subjects": 32,
+      "synchronized_cameras": 4,
+      "bytes": 6053707231,
+      "anonymous_range_status": 206,
+      "content_range": "bytes 0-63/6053707231",
+      "archive_magic_verified": true,
+      "terms": "CC BY-NC-ND 4.0 record plus dataset release agreement; scientific use with restrictions",
+      "agreement_saved": "GPJATK_Release_Agreement.pdf"
+    },
+    {
+      "name": "LJMU 360 Degree Gait",
+      "source": "https://opendata.ljmu.ac.uk/id/eprint/133/",
+      "subjects": "Repository says 65; paper says 64. Validate actual inventory before use.",
+      "cameras_per_walk": 2,
+      "bytes": 18700445600,
+      "anonymous_range_status": 206,
+      "archive_magic_verified": true,
+      "terms": "CC BY 4.0",
+      "limitations": "RGB/pose release requires silhouette extraction; only two cameras per walking task; manual synchronization/cropping"
+    },
+    {
+      "name": "CCGR full",
+      "source": "https://github.com/ShinanZou/CCGR",
+      "subjects": 970,
+      "views": 33,
+      "sequences_approx": 1600000,
+      "access": "Official derived-data links on OneDrive/Baidu; OneDrive returned web app with reauth=1, file download not verified",
+      "terms": "Non-commercial research CC BY-NC-ND; raw RGB requires signed agreement",
+      "limitations": "Verify same-take metadata before fusion. CCGR-Mini retains one random view per condition/subject and is unsuitable for this replication."
+    },
+    {
+      "name": "Multi-Gait Zenodo",
+      "source": "https://zenodo.org/records/15660286",
+      "bytes": 41451599952,
+      "anonymous_range_status": 206,
+      "zip_directory_inspected": true,
+      "zip_entries": 25570,
+      "mat_files": 24855,
+      "standalone_video_files": 0,
+      "readmes": 0,
+      "terms": "CC BY 4.0",
+      "limitations": "Only MATLAB files in archive inventory; image/silhouette contents inside MAT files not inspected, so not a verified replacement."
+    }
+  ]
+}

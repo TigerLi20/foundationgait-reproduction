@@ -1,0 +1,116 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10102474
+##  Job Name : gpjatk-fusion
+##  Nodelist : gpu1414
+##      CPUs : 
+##  Mem/Node : 16384 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 04:21:39 PM EST 2026
+###############################################################################
+{"slurm_job_id": "10102474", "cuda_visible_devices": "0", "slurm_job_gpus": "1", "device_order": "PCI_BUS_ID", "gpu": "Quadro RTX 6000", "free_GiB": 23.25616455078125, "total_GiB": 23.459716796875}
+Fold 0 learned seed 1: selected step 0, validation 81.250
+Fold 0 learned seed 2: selected step 500, validation 81.944
+Fold 0 learned seed 3: selected step 0, validation 81.250
+Fold 0 adaptive seed 1: selected step 450, validation 82.639
+Fold 0 adaptive seed 2: selected step 300, validation 82.292
+Fold 0 adaptive seed 3: selected step 200, validation 82.639
+Fold 1 learned seed 1: selected step 150, validation 67.188
+Fold 1 learned seed 2: selected step 500, validation 67.448
+Fold 1 learned seed 3: selected step 400, validation 67.332
+Fold 1 adaptive seed 1: selected step 500, validation 68.316
+Fold 1 adaptive seed 2: selected step 450, validation 67.853
+Fold 1 adaptive seed 3: selected step 350, validation 68.287
+Fold 2 learned seed 1: selected step 0, validation 93.113
+Fold 2 learned seed 2: selected step 0, validation 93.113
+Fold 2 learned seed 3: selected step 0, validation 93.113
+Fold 2 adaptive seed 1: selected step 0, validation 93.113
+Fold 2 adaptive seed 2: selected step 0, validation 93.113
+Fold 2 adaptive seed 3: selected step 0, validation 93.113
+Fold 3 learned seed 1: selected step 50, validation 95.862
+Fold 3 learned seed 2: selected step 500, validation 95.833
+Fold 3 learned seed 3: selected step 200, validation 95.747
+Fold 3 adaptive seed 1: selected step 250, validation 96.094
+Fold 3 adaptive seed 2: selected step 300, validation 96.123
+Fold 3 adaptive seed 3: selected step 350, validation 96.238
+{
+  "mode": "zeroshot",
+  "conditions": [
+    "normal",
+    "clothes",
+    "bag"
+  ],
+  "feature_manifest": {
+    "mode": "zeroshot",
+    "pilot_only": false,
+    "encoder_frozen": true,
+    "sequences": 664,
+    "embedding_shape": [
+      664,
+      512,
+      31
+    ],
+    "dtype": "float32",
+    "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+    "checkpoint_sha256": "8a6c19d34eedb22918a522387b193017c1e6173864efc4bdd0970f65b1f59fe9",
+    "config_sha256": "51ca496395e71370635ab11f1e2e4932564f507315321439d469e9e70ac8d4bc",
+    "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+    "elapsed_seconds": 30.624684441834688,
+    "slurm_job_id": "10102347",
+    "host": "gpu2250.oscar.ccv.brown.edu"
+  },
+  "elapsed_seconds": 70.3107111826539,
+  "slurm_job_id": "10102474"
+}
+Fold 0 learned seed 1: selected step 50, validation 90.278
+Fold 0 learned seed 2: selected step 200, validation 90.625
+Fold 0 learned seed 3: selected step 100, validation 90.278
+Fold 0 adaptive seed 1: selected step 350, validation 91.667
+Fold 0 adaptive seed 2: selected step 450, validation 92.708
+Fold 0 adaptive seed 3: selected step 300, validation 92.014
+Fold 1 learned seed 1: selected step 0, validation 67.245
+Fold 1 learned seed 2: selected step 0, validation 67.245
+Fold 1 learned seed 3: selected step 0, validation 67.245
+Fold 1 adaptive seed 1: selected step 0, validation 67.245
+Fold 1 adaptive seed 2: selected step 150, validation 67.506
+Fold 1 adaptive seed 3: selected step 0, validation 67.245
+Fold 2 learned seed 1: selected step 0, validation 93.345
+Fold 2 learned seed 2: selected step 0, validation 93.345
+Fold 2 learned seed 3: selected step 0, validation 93.345
+Fold 2 adaptive seed 1: selected step 0, validation 93.345
+Fold 2 adaptive seed 2: selected step 0, validation 93.345
+Fold 2 adaptive seed 3: selected step 0, validation 93.345
+Fold 3 learned seed 1: selected step 450, validation 96.904
+Fold 3 learned seed 2: selected step 300, validation 96.904
+Fold 3 learned seed 3: selected step 350, validation 96.904
+Fold 3 adaptive seed 1: selected step 350, validation 96.904
+Fold 3 adaptive seed 2: selected step 300, validation 96.788
+Fold 3 adaptive seed 3: selected step 250, validation 96.904
+{
+  "mode": "zeroshot013",
+  "conditions": [
+    "normal",
+    "clothes",
+    "bag"
+  ],
+  "feature_manifest": {
+    "mode": "zeroshot013",
+    "pilot_only": false,
+    "encoder_frozen": true,
+    "sequences": 664,
+    "embedding_shape": [
+      664,
+      512,
+      31
+    ],
+    "dtype": "float32",
+    "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+    "checkpoint_sha256": "5dee7955a3ffed583447181a2408f943f81ecdffe5d848249679a2738b52ab2e",
+    "config_sha256": "e1a527cc8c8dccd903cd53408f59cbb527a0a9db0442321085c8dfad420b1ff6",
+    "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+    "elapsed_seconds": 87.50325702503324,
+    "slurm_job_id": "10102347",
+    "host": "gpu2250.oscar.ccv.brown.edu"
+  },
+  "elapsed_seconds": 63.76283050328493,
+  "slurm_job_id": "10102474"
+}

@@ -1,0 +1,41 @@
+{
+  "checked_on": "2026-12-04",
+  "dataset_obtained": false,
+  "results": [
+    {
+      "name": "official-page.html",
+      "url": "https://web.archive.org/web/20250827123805id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/GaitMVLP.html",
+      "status": 200,
+      "bytes": 9135,
+      "saved": true,
+      "content_type": "text/html",
+      "resolved_url": "https://web.archive.org/web/20250827123805id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/GaitMVLP.html"
+    },
+    {
+      "name": "release-agreement.pdf",
+      "url": "https://web.archive.org/web/20250827123805id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/doc/OUMVLP_ReleaseAgreement.pdf",
+      "status": 200,
+      "bytes": 36828,
+      "saved": true,
+      "content_type": "application/pdf",
+      "resolved_url": "https://web.archive.org/web/20250825005334id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/doc/OUMVLP_ReleaseAgreement.pdf"
+    },
+    {
+      "name": "administrator.png",
+      "url": "https://web.archive.org/web/20250827123805id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/images/GaitDB_admin.png",
+      "status": 200,
+      "bytes": 1697,
+      "saved": true,
+      "content_type": "image/png",
+      "resolved_url": "https://web.archive.org/web/20250821155306id_/http://www.am.sanken.osaka-u.ac.jp/BiometricDB/images/GaitDB_admin.png"
+    },
+    {
+      "name": "live-archive-probe",
+      "url": "http://www.am.sanken.osaka-u.ac.jp/BiometricDB/dataset/OULP-MV/Silhouette_000-00.7z",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "saved": false
+    }
+  ],
+  "requirement_from_archived_official_page": "Password issued case by case after release agreement signed by an institutional legal representative (for students, e.g. supervisor).",
+  "archive_snapshot": "2025-08-27; historical instructions, current validity unconfirmed"
+}

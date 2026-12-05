@@ -1,0 +1,28 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10102475
+##  Job Name : gpjatk-report
+##  Nodelist : node1926
+##      CPUs : 
+##  Mem/Node : 4096 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 04:24:27 PM EST 2026
+###############################################################################
+{
+  "insight": "Quality-adaptive weighting changed Rank-1 by -1.74 to +6.60 percentage points relative to equal embedding averaging across the 12 encoder/camera-count/condition comparisons. Paired 95% intervals were above zero in 2, included zero in 10, and were below zero in 0 comparisons. Validation retained equal initial weights for 8 of 24 adaptive fold/seed fits.",
+  "adaptive_vs_equal_intervals": {
+    "above_zero": 2,
+    "includes_zero": 10,
+    "below_zero": 0
+  },
+  "adaptive_uniform_selected_fits": 8,
+  "fusion_runtime_seconds": {
+    "zeroshot": 70.3107111826539,
+    "zeroshot013": 63.76283050328493
+  },
+  "extraction_runtime_seconds": {
+    "zeroshot": 30.624684441834688,
+    "zeroshot013": 87.50325702503324
+  },
+  "report_job_id": "10102475",
+  "output": "/users/tfli/multiview-results/2026-12-04/GPJATK/final"
+}

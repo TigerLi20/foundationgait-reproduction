@@ -1,0 +1,160 @@
+{
+  "fold": {
+    "fold": 0,
+    "fit": [
+      "001",
+      "007",
+      "014",
+      "004",
+      "026",
+      "010",
+      "023",
+      "027",
+      "006",
+      "022",
+      "002",
+      "011",
+      "020",
+      "013",
+      "017",
+      "015",
+      "032",
+      "030"
+    ],
+    "validation": [
+      "012",
+      "019",
+      "003",
+      "008",
+      "024",
+      "021"
+    ],
+    "test": [
+      "028",
+      "009",
+      "016",
+      "025",
+      "005",
+      "031",
+      "029",
+      "018"
+    ]
+  },
+  "method": "adaptive",
+  "seed": 2,
+  "selected_step": 450,
+  "selected_validation_score": 92.70833134651184,
+  "history": [
+    {
+      "step": 0,
+      "validation_rank1": [
+        89.93055820465088,
+        null,
+        null
+      ],
+      "selection_score": 89.93055820465088
+    },
+    {
+      "step": 50,
+      "loss": 0.14421559870243073,
+      "validation_rank1": [
+        89.93055820465088,
+        null,
+        null
+      ],
+      "selection_score": 89.93055820465088
+    },
+    {
+      "step": 100,
+      "loss": 0.21644814312458038,
+      "validation_rank1": [
+        90.625,
+        null,
+        null
+      ],
+      "selection_score": 90.625
+    },
+    {
+      "step": 150,
+      "loss": 0.13542123138904572,
+      "validation_rank1": [
+        90.97222089767456,
+        null,
+        null
+      ],
+      "selection_score": 90.97222089767456
+    },
+    {
+      "step": 200,
+      "loss": 0.3039228916168213,
+      "validation_rank1": [
+        90.625,
+        null,
+        null
+      ],
+      "selection_score": 90.625
+    },
+    {
+      "step": 250,
+      "loss": 0.1691855639219284,
+      "validation_rank1": [
+        90.625,
+        null,
+        null
+      ],
+      "selection_score": 90.625
+    },
+    {
+      "step": 300,
+      "loss": 0.10463789850473404,
+      "validation_rank1": [
+        91.31944179534912,
+        null,
+        null
+      ],
+      "selection_score": 91.31944179534912
+    },
+    {
+      "step": 350,
+      "loss": 0.1328260898590088,
+      "validation_rank1": [
+        92.01388359069824,
+        null,
+        null
+      ],
+      "selection_score": 92.01388359069824
+    },
+    {
+      "step": 400,
+      "loss": 0.062190815806388855,
+      "validation_rank1": [
+        92.36111044883728,
+        null,
+        null
+      ],
+      "selection_score": 92.36111044883728
+    },
+    {
+      "step": 450,
+      "loss": 0.148814395070076,
+      "validation_rank1": [
+        92.70833134651184,
+        null,
+        null
+      ],
+      "selection_score": 92.70833134651184
+    },
+    {
+      "step": 500,
+      "loss": 0.14404010772705078,
+      "validation_rank1": [
+        92.70833134651184,
+        null,
+        null
+      ],
+      "selection_score": 92.70833134651184
+    }
+  ],
+  "encoder_frozen": true,
+  "parameters": 16645
+}

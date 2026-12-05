@@ -1,0 +1,338 @@
+Sequences:
+	* s1, s2, s3, s4 - Clothes1
+	* s5, s6, s7, s8 - Clothes2
+	* s9, s10 - Backpack
+
+List of sequences:	
+	* p1s1 - person 1, sequence 1 
+		start frame: 195, number of frames: 135, frames offset: 0, MoCap data: Yes
+	* p1s2 - person 1, sequence 2
+		start frame: 150, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p1s3 - person 1, sequence 3 
+		start frame: 435, number of frames: 130, frames offset: 0, MoCap data: Yes 
+	* p1s4 - person 1, sequence 4 
+		start frame: 350, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p2s1 - person 2, sequence 1 
+		start frame: 130, number of frames: 155, frames offset: 0, MoCap data: Yes
+	* p2s2 - person 2, sequence 2
+		start frame: 110, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p2s3 - person 2, sequence 3 
+		start frame: 330, number of frames: 125, frames offset: 0, MoCap data: Yes 
+	* p2s4 - person 2, sequence 4 
+		start frame: 285, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p3s1 - person 3, sequence 1 
+		start frame: 340, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p3s2 - person 3, sequence 2
+		start frame: 240, number of frames: 115, frames offset: 0, MoCap data: Yes 
+	* p3s3 - person 3, sequence 3 
+		start frame: 610, number of frames: 150, frames offset: 0, MoCap data: Yes 
+	* p3s4 - person 3, sequence 4 
+		start frame: 430, number of frames: 115, frames offset: 0, MoCap data: Yes 
+	* p4s1 - person 4, sequence 1 
+		start frame: 130, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p4s2 - person 4, sequence 2
+		start frame: 180, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p4s3 - person 4, sequence 3 
+		start frame: 310, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p4s4 - person 4, sequence 4 
+		start frame: 355, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p5s1 - person 5, sequence 1 
+		start frame: 195, number of frames: 155, frames offset: 0, MoCap data: Yes
+	* p5s2 - person 5, sequence 2
+		start frame: 140, number of frames: 160, frames offset: 0, MoCap data: Yes 
+	* p5s3 - person 5, sequence 3 
+		start frame: 430, number of frames: 155, frames offset: 0, MoCap data: Yes 
+	* p5s4 - person 5, sequence 4 
+		start frame: 385, number of frames: 150, frames offset: 0, MoCap data: Yes 
+	* p6s1 - person 6, sequence 1 
+		start frame: 110, number of frames: 90, frames offset: -1, MoCap data: Yes
+	* p6s2 - person 6, sequence 2
+		start frame: 115, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p6s3 - person 6, sequence 3 
+		start frame: 220, number of frames: 120, frames offset: -1, MoCap data: Yes 
+	* p6s4 - person 6, sequence 4 
+		start frame: 285, number of frames: 115, frames offset: 0, MoCap data: Yes 
+	* p7s1 - person 7, sequence 1 
+		start frame: 90, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p7s2 - person 7, sequence 2
+		start frame: 105, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p7s3 - person 7, sequence 3 
+		start frame: 250, number of frames: 105, frames offset: 0, MoCap data: Yes 
+	* p7s4 - person 7, sequence 4 
+		start frame: 265, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p8s1 - person 8, sequence 1 
+		start frame: 260, number of frames: 140, frames offset: 0, MoCap data: Yes
+	* p8s2 - person 8, sequence 2
+		start frame: 225, number of frames: 110, frames offset: 0, MoCap data: Yes 
+	* p8s3 - person 8, sequence 3 
+		start frame: 505, number of frames: 115, frames offset: 0, MoCap data: Yes 
+	* p8s4 - person 8, sequence 4 
+		start frame: 410, number of frames: 90, frames offset: 0, MoCap data: Yes
+	* p9s1 - person 9, sequence 1 
+		start frame: 145, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p9s2 - person 9, sequence 2
+		start frame: 165, number of frames: 135, frames offset: 0, MoCap data: Yes 
+	* p9s3 - person 9, sequence 3 
+		start frame: 340, number of frames: 135, frames offset: 0, MoCap data: Yes 
+	* p9s4 - person 9, sequence 4 
+		start frame: 370, number of frames: 140, frames offset: 0, MoCap data: Yes
+	* p10s1 - person 10, sequence 1 
+		start frame: 160, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p10s2 - person 10, sequence 2
+		start frame: 195, number of frames: 135, frames offset: 0, MoCap data: Yes 
+	* p10s3 - person 10, sequence 3 
+		start frame: 345, number of frames: 115, frames offset: 0, MoCap data: Yes 
+	* p10s4 - person 10, sequence 4 
+		start frame: 400, number of frames: 125, frames offset: 0, MoCap data: Yes 
+	* p11s1 - person 11, sequence 1 
+		start frame: 145, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p11s2 - person 11, sequence 2
+		start frame: 95, number of frames: 100, frames offset: 0, MoCap data: Yes 
+	* p11s3 - person 11, sequence 3 
+		start frame: 325, number of frames: 120, frames offset: 0, MoCap data: Yes 
+	* p11s4 - person 11, sequence 4 
+		start frame: 225, number of frames: 95, frames offset: 0, MoCap data: Yes
+	* p12s1 - person 12, sequence 1
+		start frame: 200, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p12s2 - person 12, sequence 2
+		start frame: 175, number of frames: 120, frames offset: -1, MoCap data: Yes
+	* p12s3 - person 12, sequence 3
+		start frame: 470, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p12s4 - person 12, sequence 4
+		start frame: 440, number of frames: 105, frames offset: -1, MoCap data: Yes
+	* p13s1 - person 13, sequence 1
+		start frame: 10, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p13s2 - person 13, sequence 2
+		start frame: 100, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p13s3 - person 13, sequence 3
+		start frame: 215, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p13s4 - person 13, sequence 4
+		start frame: 255, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p14s1 - person 14, sequence 1
+		start frame: 5, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p14s2 - person 14, sequence 2
+		start frame: 15, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p14s3 - person 14, sequence 3
+		start frame: 170, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p14s4 - person 14, sequence 4
+		start frame: 180, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p15s1 - person 15, sequence 1
+		start frame: 80, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p15s2 - person 15, sequence 2
+		start frame: 70, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p15s3 - person 15, sequence 3
+		start frame: 225, number of frames: 100, frames offset: 0, MoCap data: Yes
+	* p15s4 - person 15, sequence 4
+		start frame: 225, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p16s1 - person 16, sequence 1
+		start frame: 105, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p16s2 - person 16, sequence 2
+		start frame: 100, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p16s3 - person 16, sequence 3
+		start frame: 270, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p16s4 - person 16, sequence 4
+		start frame: 275, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p17s1 - person 17, sequence 1
+		start frame: 200, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p17s2 - person 17, sequence 2
+		start frame: 200, number of frames: 150, frames offset: 0, MoCap data: Yes
+	* p17s3 - person 17, sequence 3
+		start frame: 475, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p17s4 - person 17, sequence 4
+		start frame: 490, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p18s1 - person 18, sequence 1
+		start frame: 160, number of frames: 120, frames offset: -1, MoCap data: Yes
+	* p18s2 - person 18, sequence 2
+		start frame: 270, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p18s3 - person 18, sequence 3
+		start frame: 330, number of frames: 120, frames offset: -1, MoCap data: Yes
+	* p18s4 - person 18, sequence 4
+		start frame: 460, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p19s1 - person 19, sequence 1
+		start frame: 110, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p19s2 - person 19, sequence 2
+		start frame: 140, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p19s3 - person 19, sequence 3
+		start frame: 255, number of frames: 100, frames offset: 0, MoCap data: Yes
+	* p19s4 - person 19, sequence 4
+		start frame: 320, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p20s1 - person 20, sequence 1
+		start frame: 140, number of frames: 160, frames offset: 0, MoCap data: Yes
+	* p20s2 - person 20, sequence 2
+		start frame: 130, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p20s3 - person 20, sequence 3
+		start frame: 375, number of frames: 160, frames offset: 0, MoCap data: Yes
+	* p20s4 - person 20, sequence 4
+		start frame: 310, number of frames: 135, frames offset: 0, MoCap data: Yes
+	* p21s1 - person 21, sequence 1
+		start frame: 150, number of frames: 135, frames offset: 0, MoCap data: Yes
+	* p21s2 - person 21, sequence 2
+		start frame: 375, number of frames: 155, frames offset: 0, MoCap data: Yes
+	* p21s3 - person 21, sequence 3
+		start frame: 310, number of frames: 150, frames offset: 0, MoCap data: Yes
+	* p21s4 - person 21, sequence 4
+		start frame: 590, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p22s1 - person 22, sequence 1
+		start frame: 140, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p22s2 - person 22, sequence 2
+		start frame: 150, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p22s3 - person 22, sequence 3
+		start frame: 370, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p22s4 - person 22, sequence 4
+		start frame: 380, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p23s1 - person 23, sequence 1
+		start frame: 100, number of frames: 100, frames offset: 0, MoCap data: Yes
+	* p23s2 - person 23, sequence 2
+		start frame: 115, number of frames: 85, frames offset: 0, MoCap data: Yes
+	* p23s3 - person 23, sequence 3
+		start frame: 225, number of frames: 85, frames offset: 0, MoCap data: Yes
+	* p23s4 - person 23, sequence 4
+		start frame: 225, number of frames: 84, frames offset: 0, MoCap data: Yes
+	* p24s1 - person 24, sequence 1
+		start frame: 145, number of frames: 135, frames offset: 0, MoCap data: Yes
+	* p24s2 - person 24, sequence 2
+		start frame: 95, number of frames: 85, frames offset: 0, MoCap data: Yes
+	* p24s3 - person 24, sequence 3
+		start frame: 335, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p24s4 - person 24, sequence 4
+		start frame: 195, number of frames: 75, frames offset: 0, MoCap data: Yes
+	* p25s1 - person 25, sequence 1
+		start frame: 105, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p25s2 - person 25, sequence 2
+		start frame: 90, number of frames: 85, frames offset: 0, MoCap data: Yes
+	* p25s3 - person 25, sequence 3
+		start frame: 245, number of frames: 95, frames offset: 0, MoCap data: Yes
+	* p25s4 - person 25, sequence 4
+		start frame: 200, number of frames: 75, frames offset: 0, MoCap data: Yes
+	* p26s1 - person 26, sequence 1
+		start frame: 100, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p26s2 - person 26, sequence 2
+		start frame: 150, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p26s3 - person 26, sequence 3
+		start frame: 275, number of frames: 90, frames offset: 0, MoCap data: Yes
+	* p26s4 - person 26, sequence 4
+		start frame: 350, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p26s5 - person 26, sequence 5
+		start frame: 155, number of frames: 100, frames offset: 0, MoCap data: Yes
+	* p26s6 - person 26, sequence 6
+		start frame: 120, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p26s7 - person 26, sequence 7
+		start frame: 300, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p26s8 - person 26, sequence 8
+		start frame: 300, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p26s9 - person 26, sequence 9
+		start frame: 140, number of frames: 140, frames offset: 0, MoCap data: No
+	* p26s10 - person 26, sequence 10
+		start frame: 360, number of frames: 120, frames offset: 0, MoCap data: No
+	* p27s1 - person 27, sequence 1
+		start frame: 160, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p27s2 - person 27, sequence 2
+		start frame: 135, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p27s3 - person 27, sequence 3
+		start frame: 350, number of frames: 135, frames offset: 0, MoCap data: Yes
+	* p27s4 - person 27, sequence 4
+		start frame: 310, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p27s5 - person 27, sequence 5
+		start frame: 130, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p27s6 - person 27, sequence 6
+		start frame: 110, number of frames: 130, frames offset: 0, MoCap data: Yes
+	* p27s7 - person 27, sequence 7
+		start frame: 325, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p27s8 - person 27, sequence 8
+		start frame: 270, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p27s9 - person 27, sequence 9
+		start frame: 180, number of frames: 145, frames offset: 0, MoCap data: No
+	* p27s10 - person 27, sequence 10
+		start frame: 370, number of frames: 115, frames offset: 0, MoCap data: No		
+	* p28s1 - person 28, sequence 1
+		start frame: 155, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p28s2 - person 28, sequence 2
+		start frame: 165, number of frames: 155, frames offset: 0, MoCap data: Yes
+	* p28s3 - person 28, sequence 3
+		start frame: 355, number of frames: 150, frames offset: 0, MoCap data: Yes
+	* p28s4 - person 28, sequence 4
+		start frame: 380, number of frames: 160, frames offset: 0, MoCap data: Yes
+	* p28s5 - person 28, sequence 5
+		start frame: 170, number of frames: 180, frames offset: 0, MoCap data: Yes
+	* p28s6 - person 28, sequence 6
+		start frame: 150, number of frames: 155, frames offset: 0, MoCap data: Yes
+	* p28s7 - person 28, sequence 7
+		start frame: 400, number of frames: 185, frames offset: 0, MoCap data: Yes
+	* p28s8 - person 28, sequence 8
+		start frame: 355, number of frames: 145, frames offset: 0, MoCap data: Yes
+	* p28s9 - person 28, sequence 9
+		start frame: 160, number of frames: 170, frames offset: 0, MoCap data: No
+	* p28s10 - person 28, sequence 10
+		start frame: 390, number of frames: 185, frames offset: 0, MoCap data: No
+	* p29s1 - person 26, sequence 1
+		start frame: 200, number of frames: 140, frames offset: 0, MoCap data: Yes
+	* p29s2 - person 26, sequence 2
+		start frame: 150, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p29s3 - person 26, sequence 3
+		start frame: 380, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p29s4 - person 26, sequence 4
+		start frame: 315, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p29s5 - person 26, sequence 5
+		start frame: 180, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p29s6 - person 26, sequence 6
+		start frame: 140, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p29s7 - person 26, sequence 7
+		start frame: 340, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p29s8 - person 26, sequence 8
+		start frame: 325, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p29s9 - person 26, sequence 9
+		start frame: 130, number of frames: 110, frames offset: 0, MoCap data: No
+	* p29s10 - person 26, sequence 10
+		start frame: 285, number of frames: 115, frames offset: 0, MoCap data: No
+	* p30s1 - person 30, sequence 1
+		start frame: 145, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p30s2 - person 30, sequence 2
+		start frame: 115, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p30s3 - person 30, sequence 3
+		start frame: 330, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p30s4 - person 30, sequence 4
+		start frame: 295, number of frames: 110, frames offset: 0, MoCap data: Yes
+	* p30s5 - person 30, sequence 5
+		start frame: 130, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p30s6 - person 30, sequence 6
+		start frame: 125, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p30s7 - person 30, sequence 7
+		start frame: 315, number of frames: 95, frames offset: 0, MoCap data: Yes
+	* p30s8 - person 30, sequence 8
+		start frame: 260, number of frames: 95, frames offset: 0, MoCap data: Yes
+	* p30s9 - person 30, sequence 9
+		start frame: 130, number of frames: 130, frames offset: 0, MoCap data: No
+	* p30s10 - person 30, sequence 10
+		start frame: 330, number of frames: 120, frames offset: 0, MoCap data: No
+	* p31s1 - person 31, sequence 1
+		start frame: 125, number of frames: 115, frames offset: 0, MoCap data: Yes
+	* p31s2 - person 31, sequence 2
+		start frame: 150, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p31s3 - person 31, sequence 3
+		start frame: 275, number of frames: 105, frames offset: 0, MoCap data: Yes
+	* p31s4 - person 31, sequence 4
+		start frame: 320, number of frames: 100, frames offset: 0, MoCap data: Yes
+	* p31s5 - person 31, sequence 5
+		start frame: 130, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p31s6 - person 31, sequence 6
+		start frame: 110, number of frames: 125, frames offset: 0, MoCap data: Yes
+	* p31s7 - person 31, sequence 7
+		start frame: 310, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p31s8 - person 31, sequence 8
+		start frame: 300, number of frames: 120, frames offset: 0, MoCap data: Yes
+	* p31s9 - person 31, sequence 9
+		start frame: 130, number of frames: 125, frames offset: 0, MoCap data: No
+	* p31s10 - person 31, sequence 10
+		start frame: 290, number of frames: 115, frames offset: 0, MoCap data: No
+	* p32s1 - person 32, sequence 1
+		start frame: 190, number of frames: 160, frames offset: 0, MoCap data: Yes
+	* p32s2 - person 32, sequence 2
+		start frame: 165, number of frames: 180, frames offset: 0, MoCap data: Yes
+	* p32s3 - person 32, sequence 3
+		start frame: 400, number of frames: 165, frames offset: 0, MoCap data: Yes
+	* p32s4 - person 32, sequence 4
+		start frame: 380, number of frames: 160, frames offset: 0, MoCap data: Yes
+	* p32s9 - person 32, sequence 9
+		start frame: 190, number of frames: 155, frames offset: 0, MoCap data: No
+	* p32s10 - person 32, sequence 10
+		start frame: 385, number of frames: 160, frames offset: 0, MoCap data: No		

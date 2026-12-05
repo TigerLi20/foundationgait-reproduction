@@ -1,0 +1,224 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10101741
+##  Job Name : gpjatk-prepare
+##  Nodelist : node1948
+##      CPUs : 
+##  Mem/Node : 16384 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 04:06:20 PM EST 2026
+###############################################################################
+Validating 82676 extracted PNGs against archive sizes/CRCs.
+Preprocessed 50/664 camera sequences.
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+Preprocessed 100/664 camera sequences.
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+libpng warning: sBIT: invalid
+Preprocessed 150/664 camera sequences.
+Preprocessed 200/664 camera sequences.
+Preprocessed 250/664 camera sequences.
+Preprocessed 300/664 camera sequences.
+Preprocessed 350/664 camera sequences.
+Preprocessed 400/664 camera sequences.
+Preprocessed 450/664 camera sequences.
+Preprocessed 500/664 camera sequences.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0152.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0153.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0154.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0155.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0156.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0157.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0158.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0159.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0160.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s2/Silhouettes/c3/0161.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s6/Silhouettes/c3/0140.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s6/Silhouettes/c3/0141.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s6/Silhouettes/c3/0142.png has no center.
+Preprocessed 550/664 camera sequences.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0130.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0131.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0132.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0133.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0134.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0135.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p29s9/Silhouettes/c3/0136.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0115.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0116.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0117.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0118.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0119.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0120.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0121.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0122.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0123.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0124.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0125.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0126.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s2/Silhouettes/c3/0127.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0125.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0126.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0127.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0128.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0129.png has no data.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0130.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0131.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p30s6/Silhouettes/c3/0132.png has no center.
+Preprocessed 600/664 camera sequences.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c1/0341.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c1/0342.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c1/0343.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c1/0344.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0165.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0166.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0167.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0168.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0169.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0170.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0171.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0172.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0173.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0174.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0175.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0176.png has no center.
+WARNING:root:/oscar/scratch/tfli/foundationgait/gpjatk/raw/Sequences/p32s2/Silhouettes/c3/0177.png has no center.
+Preprocessed 650/664 camera sequences.
+{
+  "subjects": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032"
+  ],
+  "walking_takes": 166,
+  "camera_sequences": 664,
+  "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+  "preprocessing_elapsed_seconds": 290.41686937212944,
+  "preprocessing_source_sha256": "79a0dd658b6eceee27d381272f0a615a41178c2b3d358f2ba460be0ab14c351e",
+  "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+  "all_silhouette_png_crcs_verified": true,
+  "slurm_job_id": "10101741",
+  "ready_for_extraction": true
+}

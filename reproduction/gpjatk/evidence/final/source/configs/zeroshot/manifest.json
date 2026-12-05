@@ -1,0 +1,19 @@
+{
+  "mode": "zeroshot",
+  "pilot_only": false,
+  "encoder_frozen": true,
+  "sequences": 664,
+  "embedding_shape": [
+    664,
+    512,
+    31
+  ],
+  "dtype": "float32",
+  "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+  "checkpoint_sha256": "8a6c19d34eedb22918a522387b193017c1e6173864efc4bdd0970f65b1f59fe9",
+  "config_sha256": "51ca496395e71370635ab11f1e2e4932564f507315321439d469e9e70ac8d4bc",
+  "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+  "elapsed_seconds": 30.624684441834688,
+  "slurm_job_id": "10102347",
+  "host": "gpu2250.oscar.ccv.brown.edu"
+}

@@ -1,0 +1,419 @@
+{
+  "dataset": "GPJATK",
+  "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+  "encoder_frozen": true,
+  "folds": [
+    {
+      "fold": 0,
+      "fit": [
+        "001",
+        "007",
+        "014",
+        "004",
+        "026",
+        "010",
+        "023",
+        "027",
+        "006",
+        "022",
+        "002",
+        "011",
+        "020",
+        "013",
+        "017",
+        "015",
+        "032",
+        "030"
+      ],
+      "validation": [
+        "012",
+        "019",
+        "003",
+        "008",
+        "024",
+        "021"
+      ],
+      "test": [
+        "028",
+        "009",
+        "016",
+        "025",
+        "005",
+        "031",
+        "029",
+        "018"
+      ]
+    },
+    {
+      "fold": 1,
+      "fit": [
+        "028",
+        "016",
+        "025",
+        "005",
+        "031",
+        "018",
+        "024",
+        "006",
+        "002",
+        "011",
+        "020",
+        "012",
+        "013",
+        "017",
+        "015",
+        "032",
+        "030",
+        "003"
+      ],
+      "validation": [
+        "022",
+        "021",
+        "023",
+        "029",
+        "009",
+        "027"
+      ],
+      "test": [
+        "008",
+        "001",
+        "019",
+        "007",
+        "014",
+        "004",
+        "026",
+        "010"
+      ]
+    },
+    {
+      "fold": 2,
+      "fit": [
+        "028",
+        "025",
+        "005",
+        "029",
+        "018",
+        "001",
+        "019",
+        "007",
+        "014",
+        "004",
+        "026",
+        "020",
+        "012",
+        "013",
+        "017",
+        "032",
+        "030",
+        "003"
+      ],
+      "validation": [
+        "031",
+        "015",
+        "009",
+        "010",
+        "016",
+        "008"
+      ],
+      "test": [
+        "024",
+        "023",
+        "027",
+        "006",
+        "021",
+        "022",
+        "002",
+        "011"
+      ]
+    },
+    {
+      "fold": 3,
+      "fit": [
+        "028",
+        "009",
+        "016",
+        "025",
+        "005",
+        "008",
+        "001",
+        "007",
+        "014",
+        "004",
+        "026",
+        "010",
+        "024",
+        "023",
+        "027",
+        "006",
+        "022",
+        "011"
+      ],
+      "validation": [
+        "031",
+        "021",
+        "018",
+        "029",
+        "019",
+        "002"
+      ],
+      "test": [
+        "020",
+        "012",
+        "013",
+        "017",
+        "015",
+        "032",
+        "030",
+        "003"
+      ]
+    }
+  ],
+  "gallery_take": "s01",
+  "probe_takes": [
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10"
+  ],
+  "conditions": {
+    "normal": [
+      "s02",
+      "s03",
+      "s04"
+    ],
+    "clothes": [
+      "s05",
+      "s06",
+      "s07",
+      "s08"
+    ],
+    "bag": [
+      "s09",
+      "s10"
+    ]
+  },
+  "camera_configurations": {
+    "1": [
+      {
+        "gallery": "c1",
+        "probes": [
+          "c2"
+        ]
+      },
+      {
+        "gallery": "c1",
+        "probes": [
+          "c3"
+        ]
+      },
+      {
+        "gallery": "c1",
+        "probes": [
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c1"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c3"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c1"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c2"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c1"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c2"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c3"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "gallery": "c1",
+        "probes": [
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "gallery": "c1",
+        "probes": [
+          "c2",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c1",
+        "probes": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c1",
+          "c3"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c1",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c1",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c2",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c1",
+          "c2"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c1",
+          "c3"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c2",
+          "c3"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "gallery": "c1",
+        "probes": [
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c2",
+        "probes": [
+          "c1",
+          "c3",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c3",
+        "probes": [
+          "c1",
+          "c2",
+          "c4"
+        ]
+      },
+      {
+        "gallery": "c4",
+        "probes": [
+          "c1",
+          "c2",
+          "c3"
+        ]
+      }
+    ]
+  },
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "training_steps": 500,
+  "validation_every": 50,
+  "fixed_learning_rate": 0.01,
+  "adaptive_learning_rate": 0.001,
+  "margin": 0.2,
+  "logit_penalty": 0.01,
+  "selection_metric": "mean of normal/clothes/bag validation Rank-1 where condition has probes",
+  "validation_gallery": "validation identities only",
+  "fitting_gallery": "fitting identities only",
+  "test_gallery": "all 32 enrolled identities, fixed for every fold and method",
+  "distance": "float32 mean Euclidean distance over body parts",
+  "coverage": "all four raw camera streams exist; compare methods on identical complete query groups",
+  "frame_budget": "full preprocessed sequence per camera; no matched total frame-budget control",
+  "bootstrap": "2000 probe-subject cluster draws, gallery and fitted heads fixed; omit draws with empty condition",
+  "source_preprocessing": "unchanged upstream datasets/pretreatment.py imgs2pickle, 64x64 then model crop to 64x44",
+  "same_walk_provenance": "official GPJATK describes each sequence as four synchronized camera streams; group by pXsY",
+  "nominal_sync_frame_ranges_equal": true,
+  "locked_before_feature_extraction": true
+}

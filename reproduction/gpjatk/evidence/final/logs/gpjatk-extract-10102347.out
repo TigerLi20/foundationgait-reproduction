@@ -1,0 +1,94 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10102347
+##  Job Name : gpjatk-extract
+##  Nodelist : gpu2250
+##      CPUs : 
+##  Mem/Node : 32768 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 04:17:57 PM EST 2026
+###############################################################################
+{"slurm_job_id": "10102347", "cuda_visible_devices": "0", "slurm_job_gpus": "1", "device_order": "PCI_BUS_ID", "gpu": "NVIDIA RTX A5500", "free_GiB": 21.77349853515625, "total_GiB": 22.05609130859375}
+WARNING:dinov2:xFormers not available
+WARNING:dinov2:xFormers not available
+[2026-12-04 16:18:34] [INFO]: Teacher Backbone Count: 65.73536M
+[2026-12-04 16:18:34] [INFO]: All Backbone Count: 131.47072M
+[2026-12-04 16:18:34] [INFO]: => init successfully
+[2026-12-04 16:18:34] [INFO]: [{'dataset_name': 'GPJATK', 'dataset_root': '/oscar/scratch/tfli/foundationgait/gpjatk/data-pkl', 'dataset_partition': '/oscar/scratch/tfli/foundationgait/gpjatk/extraction-partition.json', 'data_in_use': [True], 'num_workers': 1, 'remove_no_gallery': False, 'test_dataset_name': 'GPJATK', 'cache': False, 'self_supervised': True}]
+[2026-12-04 16:18:34] [INFO]: -------- Test Pid List --------
+[2026-12-04 16:18:34] [INFO]: [001, 002, ..., 032], Len: 32
+INFO:root:Find Unexpected Args(batch_shuffle, frames_all_limit) in the Configuration of - InferenceSampler -
+[2026-12-04 16:18:36] [INFO]: Restore Parameters from /oscar/scratch/tfli/foundationgait/checkpoints/FoundationGait_Scaling_L1484_C8421.pt !!!
+zeroshot: extracted 50/664 in 3.6s
+zeroshot: extracted 100/664 in 5.9s
+zeroshot: extracted 150/664 in 8.1s
+zeroshot: extracted 200/664 in 10.2s
+zeroshot: extracted 250/664 in 12.2s
+zeroshot: extracted 300/664 in 14.3s
+zeroshot: extracted 350/664 in 16.7s
+zeroshot: extracted 400/664 in 18.6s
+zeroshot: extracted 450/664 in 20.6s
+zeroshot: extracted 500/664 in 23.1s
+zeroshot: extracted 550/664 in 25.5s
+zeroshot: extracted 600/664 in 27.5s
+zeroshot: extracted 650/664 in 29.8s
+{
+  "mode": "zeroshot",
+  "pilot_only": false,
+  "encoder_frozen": true,
+  "sequences": 664,
+  "embedding_shape": [
+    664,
+    512,
+    31
+  ],
+  "dtype": "float32",
+  "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+  "checkpoint_sha256": "8a6c19d34eedb22918a522387b193017c1e6173864efc4bdd0970f65b1f59fe9",
+  "config_sha256": "51ca496395e71370635ab11f1e2e4932564f507315321439d469e9e70ac8d4bc",
+  "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+  "elapsed_seconds": 30.624684441834688,
+  "slurm_job_id": "10102347",
+  "host": "gpu2250.oscar.ccv.brown.edu"
+}
+WARNING:dinov2:xFormers not available
+WARNING:dinov2:xFormers not available
+[2026-12-04 16:19:38] [INFO]: Teacher Backbone Count: 164.89952M
+[2026-12-04 16:19:39] [INFO]: All Backbone Count: 329.79904M
+[2026-12-04 16:19:39] [INFO]: => init successfully
+[2026-12-04 16:19:39] [INFO]: [{'dataset_name': 'GPJATK', 'dataset_root': '/oscar/scratch/tfli/foundationgait/gpjatk/data-pkl', 'dataset_partition': '/oscar/scratch/tfli/foundationgait/gpjatk/extraction-partition.json', 'data_in_use': [True], 'num_workers': 1, 'remove_no_gallery': False, 'test_dataset_name': 'GPJATK', 'cache': False, 'self_supervised': True}]
+[2026-12-04 16:19:39] [INFO]: -------- Test Pid List --------
+[2026-12-04 16:19:39] [INFO]: [001, 002, ..., 032], Len: 32
+INFO:root:Find Unexpected Args(batch_shuffle, frames_all_limit) in the Configuration of - InferenceSampler -
+[2026-12-04 16:19:41] [INFO]: Restore Parameters from /oscar/scratch/tfli/foundationgait/checkpoints/FoundationGait_Scaling_L143216_C8421.pt !!!
+zeroshot013: extracted 50/664 in 7.9s
+zeroshot013: extracted 100/664 in 14.6s
+zeroshot013: extracted 150/664 in 21.1s
+zeroshot013: extracted 200/664 in 27.3s
+zeroshot013: extracted 250/664 in 33.3s
+zeroshot013: extracted 300/664 in 39.8s
+zeroshot013: extracted 350/664 in 46.8s
+zeroshot013: extracted 400/664 in 52.1s
+zeroshot013: extracted 450/664 in 58.3s
+zeroshot013: extracted 500/664 in 65.5s
+zeroshot013: extracted 550/664 in 72.7s
+zeroshot013: extracted 600/664 in 78.6s
+zeroshot013: extracted 650/664 in 85.2s
+{
+  "mode": "zeroshot013",
+  "pilot_only": false,
+  "encoder_frozen": true,
+  "sequences": 664,
+  "embedding_shape": [
+    664,
+    512,
+    31
+  ],
+  "dtype": "float32",
+  "protocol_sha256": "33427b4088d923162680087c159c990bff07d28429ea9d97eae4a0cc2965ab57",
+  "checkpoint_sha256": "5dee7955a3ffed583447181a2408f943f81ecdffe5d848249679a2738b52ab2e",
+  "config_sha256": "e1a527cc8c8dccd903cd53408f59cbb527a0a9db0442321085c8dfad420b1ff6",
+  "source_sha256": "92fc46cf750c537851aabf1fdc9f413f254a51fe3430374ca1fc3b3aaeb30a8a",
+  "elapsed_seconds": 87.50325702503324,
+  "slurm_job_id": "10102347",
+  "host": "gpu2250.oscar.ccv.brown.edu"
+}

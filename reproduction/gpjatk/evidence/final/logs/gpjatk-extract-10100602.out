@@ -1,0 +1,96 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10100602
+##  Job Name : gpjatk-extract
+##  Nodelist : gpu3005
+##      CPUs : 
+##  Mem/Node : 32768 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 04:11:31 PM EST 2026
+###############################################################################
+{"status": "passed", "synthetic_only": true, "checks": ["distance agrees with direct cdist", "known-label Rank-1 and Rank-5", "all methods equal at uniform initialization", "matched missing-camera eligibility", "absent enrollment remains failure", "gallery/probe camera exclusion"]}
+WARNING:dinov2:xFormers not available
+WARNING:dinov2:xFormers not available
+[2026-12-04 16:12:25] [INFO]: Teacher Backbone Count: 65.73536M
+[2026-12-04 16:12:25] [INFO]: All Backbone Count: 131.47072M
+[2026-12-04 16:12:25] [INFO]: => init successfully
+[2026-12-04 16:12:25] [INFO]: [{'dataset_name': 'GPJATK', 'dataset_root': '/oscar/scratch/tfli/foundationgait/gpjatk/data-pkl', 'dataset_partition': '/oscar/scratch/tfli/foundationgait/gpjatk/extraction-partition.json', 'data_in_use': [True], 'num_workers': 1, 'remove_no_gallery': False, 'test_dataset_name': 'GPJATK', 'cache': False, 'self_supervised': True}]
+[2026-12-04 16:12:25] [INFO]: -------- Test Pid List --------
+[2026-12-04 16:12:25] [INFO]: [001, 002, ..., 032], Len: 32
+INFO:root:Find Unexpected Args(batch_shuffle, frames_all_limit) in the Configuration of - InferenceSampler -
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/reproduction/gpjatk/extract.py", line 123, in <module>
+[rank0]:     main()
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/reproduction/gpjatk/extract.py", line 77, in main
+[rank0]:     model = getattr(models, cfg['model_cfg']['model'])(cfg, training=False)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/opengait/modeling/models/foundationgait.py", line 147, in __init__
+[rank0]:     super(FoundationGait_Scaling, self).__init__(cfgs, training=training)
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/opengait/modeling/multidataset_model.py", line 79, in __init__
+[rank0]:     self.resume_ckpt(restore_hint)
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/opengait/modeling/base_model.py", line 288, in resume_ckpt
+[rank0]:     self._load_ckpt(save_name)
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/OpenGait/opengait/modeling/base_model.py", line 252, in _load_ckpt
+[rank0]:     checkpoint = torch.load(save_name, map_location=torch.device(
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 1360, in load
+[rank0]:     return _load(
+[rank0]:            ^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 1848, in _load
+[rank0]:     result = unpickler.load()
+[rank0]:              ^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 1812, in persistent_load
+[rank0]:     typed_storage = load_tensor(
+[rank0]:                     ^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 1784, in load_tensor
+[rank0]:     wrap_storage=restore_location(storage, location),
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 1690, in restore_location
+[rank0]:     return default_restore_location(storage, str(map_location))
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 601, in default_restore_location
+[rank0]:     result = fn(storage, location)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/serialization.py", line 540, in _deserialize
+[rank0]:     return obj.to(device=device)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/storage.py", line 279, in to
+[rank0]:     return _to(self, device, non_blocking)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/_utils.py", line 88, in _to
+[rank0]:     untyped_storage = torch.UntypedStorage(self.size(), device=device)
+[rank0]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 44.47 GiB of which 24.12 MiB is free. Process 896695 has 42.78 GiB memory in use. Including non-PyTorch memory, this process has 1.65 GiB memory in use. Of the allocated memory 1.19 GiB is allocated by PyTorch, and 45.16 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]:[W1204 16:12:28.533828145 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+E1204 16:12:29.802000 3433149 torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 3433159) of binary: /oscar/scratch/tfli/foundationgait/env/bin/python
+Traceback (most recent call last):
+  File "/oscar/scratch/tfli/foundationgait/env/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/tfli/foundationgait/env/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+reproduction/gpjatk/extract.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-04_16:12:29
+  host      : gpu3005.oscar.ccv.brown.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3433159)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

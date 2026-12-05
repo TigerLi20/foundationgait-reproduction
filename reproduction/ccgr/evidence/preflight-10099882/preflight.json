@@ -1,0 +1,56 @@
+{
+  "job_id": "10099882",
+  "host": "node1915.oscar.ccv.brown.edu",
+  "torch_version": "2.5.1+cu121",
+  "official_source_revision": "65e7cff26648c1faaebb31b5e4a75bac0f2c9103",
+  "checkpoints": {
+    "zeroshot": {
+      "path": "/oscar/scratch/tfli/foundationgait/checkpoints/FoundationGait_Scaling_L1484_C8421.pt",
+      "verified": true,
+      "sha256": "8a6c19d34eedb22918a522387b193017c1e6173864efc4bdd0970f65b1f59fe9"
+    },
+    "zeroshot013": {
+      "path": "/oscar/scratch/tfli/foundationgait/checkpoints/FoundationGait_Scaling_L143216_C8421.pt",
+      "verified": true,
+      "sha256": "5dee7955a3ffed583447181a2408f943f81ecdffe5d848249679a2738b52ab2e"
+    }
+  },
+  "sources": {
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/ShinanZou/CCGR/65e7cff26648c1faaebb31b5e4a75bac0f2c9103/README.md",
+      "sha256": "f6cf5da4b1e61554d1f854b00497347eb35c829c37f9699973112c9762b4d662",
+      "bytes": 6957
+    },
+    "datasets/CCGR/CCGR.json": {
+      "url": "https://raw.githubusercontent.com/ShinanZou/CCGR/65e7cff26648c1faaebb31b5e4a75bac0f2c9103/datasets/CCGR/CCGR.json",
+      "sha256": "092ea1dfdc3a4dc463b7b5895f6744573c8fb8af518e8b9e512aa03bb96e93f3",
+      "bytes": 14509
+    },
+    "CCGR_EVA.py": {
+      "url": "https://raw.githubusercontent.com/ShinanZou/CCGR/65e7cff26648c1faaebb31b5e4a75bac0f2c9103/CCGR_EVA.py",
+      "sha256": "513f7a5cdc0a2b52b9dd61388d61513dc3bc3239b12c6aafdfc065cec9aadcbd",
+      "bytes": 18813
+    },
+    "configs/gaitbase/gaitbase_CCGR.yaml": {
+      "url": "https://raw.githubusercontent.com/ShinanZou/CCGR/65e7cff26648c1faaebb31b5e4a75bac0f2c9103/configs/gaitbase/gaitbase_CCGR.yaml",
+      "sha256": "088829f11976980e54c07e5c368b09bdb983a6872cb7ce616703fb40a0cddbc5",
+      "bytes": 2574
+    }
+  },
+  "access": {
+    "onedrive_listing": {
+      "http_status": 401
+    },
+    "baidu_page": {
+      "http_status": 403
+    }
+  },
+  "dataset_downloaded": false,
+  "recognition_experiment_started": false,
+  "official_partition_matches_local": true,
+  "official_partition_counts": {
+    "TRAIN_SET": 571,
+    "TEST_SET": 400
+  },
+  "status": "preflight_complete_dataset_access_unresolved"
+}

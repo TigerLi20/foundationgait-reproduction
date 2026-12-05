@@ -1,0 +1,166 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ja">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=Shift_JIS">
+<meta http-equiv="content-style-type" content="text/css">
+<title>OU-ISIR Gait Database, Multi-View Large Population Dataset </title>
+<link rel="stylesheet" type="text/css" href="csstemplate/style.css">
+</head>
+<body>
+<div id="PAGETOP">
+
+<!--================-->
+<!--　　ヘッダー　　-->
+<!--================-->
+<div id="HEADER">
+<h1>OU-ISIR Biometric Database</h1>
+
+ <ul id="PAN">
+   <li><a href="index.html">Index</a></li>
+   <li>The OU-ISIR Gait Database, Multi-View Large Population Dataset</li>
+ </ul>
+</div>
+<hr>
+
+
+<!--================-->
+<!--　　メニュー　　-->
+<!--================-->
+
+<div id="MENU">
+<h2>menu</h2>
+ <ul>
+   <li id="MENU01"><a href="index.html">Index</a></li>
+   <li id="MENU02"><a href="GaitTM.html">Gait Database Treadmill Dataset</a></li>
+   <li id="MENU03"><a href="GaitLP.html">Gait Database Large Population Dataset</a></li>
+   <li id="MENU04"><a href="GaitST.html">Gait Database Speed Transition Dataset</a></li>
+   <li id="MENU05"><a href="GaitLPAge.html">Gait Database Large Population Dataset with Age</a></li>
+   <li id="MENU06"><a href="GaitLPBag.html">Gait Database Large Population Dataset with Bag</a></li>
+   <li id="MENU07" class="menu-on"><a href="GaitMVLP.html">Gait Database Multi-view Large Population Dataset</a></li>
+   <li id="MENU08"><a href="GaitLPPose.html">Gait Database Multi-view Large Population Dataset with Pose Sequence</a></li>
+   <li id="MENU09"><a href="GaitLPMesh.html">Gait Database Multi-view Large Population Dataset with Human Meshes</a></li>
+   <li id="MENU10"><a href="GaitLPOF.html">Gait Database Multi-view Large Population Dataset with Dense Optical Flow</a></li>
+   <li id="MENU11"><a href="InertialGait.html">Gait Database Inertial Sensor Dataset</a></li>
+   <li id="MENU12"><a href="SimilarActionsInertialDB.html">Gait Database Similar Action Inertial Dataset</a></li>
+   <li id="MENU13"><a href="BioScore.html">Biometric Score Dataset</a></li>
+  </ul></div>
+<hr>
+
+
+<!--================-->
+<!--　　記事部分　　-->
+<!--================-->
+<div id="KIZI">
+
+<h2>The OU-ISIR Gait Database, Multi-View Large Population Dataset</h2>
+<div class="text">
+
+<h3> Introduction </h3>
+
+<p>
+The OU-ISIR Gait Database, Multi-View Large Population Dataset (OU-MVLP) is meant to aid research efforts in the general area of developing, testing and evaluating algorithms for cross-view gait recognition.
+The Institute of Scientific and Industrial Research (ISIR), Osaka University (OU) has copyright in the collection of gait video and associated data and serves as a distributor of the OU-ISIR Gait Database.
+<br><br>
+The data was collected in conjunction with an experience-based long-run exhibition of video-based gait analysis at a science museum. The approved informed consent was obtained from all the subjects in this dataset. The dataset consists of 10,307 subjects (5,114 males and 5,193 females with various ages, ranging from 2 to 87 years) from 14 view angles, ranging 0&deg-90&deg, 180&deg-270&deg.
+Gait images of 1,280 x 980 pixels at 25 fps are captured by seven network cameras (Cam1-7) placed at intervals of 15-deg azimuth angles along a quarter of a circle whose center coincides with the center of the walking course. Its radius is approximately 8 m and height is approximately 5 m. 
+<br><br>
+<img src="./images/camera_setup.png" height=400>
+<br><br>
+The subject repeat forward (A to B) and backward (B to A) walking twice of each, 28 gait image sequences (=7 (cameras) x 2 (forward and backward) x 2 (twice)) can be captured per one subject. The view angle of our dataset is defined as follows.
+<br><br>
+<img src="./images/view_definition.png" height=300>
+<br><br>
+
+<ul>
+	<li>	
+N. Takemura, Y. Makihara, D. Muramatsu, T. Echigo, and Y. Yagi, " Multi-view large population gait dataset and its performance evaluation for cross-view gait recognition", IPSJ Trans. on Computer Vision and Applications, Vol. 10, No. 4, pp. 1-14, Feb. 2018.
+ <a href="./doc/Bib_cva_OUMVLP.txt" target="_blank">[Bib]</a>
+	</li>
+</ul>
+</p>
+<br><br>
+
+
+<h3> Dataset </h3>
+The entire data set was divided into two disjoint subsets, i.e., training and testing set, that both have almost the same size.
+<br><br>
+Examples of silhouette sequence ( view angle = 90&deg ) are shown below.
+<br><br>
+<img src="./images/silhouette_examples.png" height=200>
+<br><br>
+
+Examples of size-normalized GEI for each view angles, are shown in the following figure.
+<br><br>
+<img src="./images/GEI_examples2.png" height=250>
+<br><br>
+<br><br>
+
+<h3> How to get the dataset? </h3>
+To advance the state-of-the-art in gait-based application, this dataset including <strong>a set of size-normalized GEI, silhouette sequences, subject ID list ( training, probe and gallery set ) and silhouette frame list (frames used for generating GEI )</strong> could be downloaded as a zip file with password protection and the password will be issued on a case-by-case basis. To receive the password, the requestor must send  <strong>the release agreement signed by a legal representative of your institution</strong> (e.g., your supervisor if you are a student) to the database administrator by mail, e-mail, or FAX.
+<br><br>
+<ul>
+
+  <li> <a href="./doc/OUMVLP_ReleaseAgreement.pdf" target="_blank"> Release agreement</a></li>
+  
+  <li> Dataset
+    <ul>
+      <li> <a href="./dataset/OULP-MV/GEI.zip">GEI</a> </a> ( GEI/{view}-{sequence}/{subject}.png )</li>
+<li> Silhouette ( Silhouette_{view}-{sequence}/{subject}/{frame}.png )
+  <ul>
+<li> <a href="./dataset/OULP-MV/Silhouette_000-00.7z">Silhouette_000-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_000-01.7z">Silhouette_000-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_015-00.7z">Silhouette_015-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_015-01.7z">Silhouette_015-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_030-00.7z">Silhouette_030-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_030-01.7z">Silhouette_030-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_045-00.7z">Silhouette_045-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_045-01.7z">Silhouette_045-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_060-00.7z">Silhouette_060-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_060-01.7z">Silhouette_060-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_075-00.7z">Silhouette_075-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_075-01.7z">Silhouette_075-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_090-00.7z">Silhouette_090-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_090-01.7z">Silhouette_090-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_180-00.7z">Silhouette_180-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_180-01.7z">Silhouette_180-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_195-00.7z">Silhouette_195-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_195-01.7z">Silhouette_195-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_210-00.7z">Silhouette_210-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_210-01.7z">Silhouette_210-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_225-00.7z">Silhouette_225-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_225-01.7z">Silhouette_225-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_240-00.7z">Silhouette_240-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_240-01.7z">Silhouette_240-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_255-00.7z">Silhouette_255-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_255-01.7z">Silhouette_255-01</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_270-00.7z">Silhouette_270-00</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Silhouette_270-01.7z">Silhouette_270-01</a> </a></li>
+</ul>
+</li>
+<li> <a href="./dataset/OULP-MV/ID_list.csv">Subject_List</a> </a></li>
+<li> <a href="./dataset/OULP-MV/Frame_forGEI.zip">Silhouette_List</a> </a></li>
+
+	<li> <a href="./dataset/OULP-MV/subject_info_OUMVLP.csv">Subject list with age and gender</a> Note: When you use the age and gender labels, please refer to the following paper as well as the above-mentioned original paper.</li>
+
+<li>
+C. Xu, Y. Makihara, R. Liao, H. Niitsuma, X. Li, Y. Yagi, J. Lu, ``APPLICATIONS: Real-Time Gait-Based Age Estimation and Gender Classification from a Single Image,'' Prof. of the IEEE Winter Conf. on Applications of Computer Vision 2021 (WACV 2021), online, pp. 1-11, Jan. 2021.
+ <a href="./doc/Bib_WACV2021.txt" target="_blank">[Bib]</a>
+</li>
+
+</ul>
+</li>
+
+
+
+
+<hr><br>
+<h4>The database administrator</h4>
+Department of Intelligent Media, The Institute of Scientific and Industrial Research, Osaka University<br>
+Address: 8-1 Mihogaoka, Ibaraki, Osaka, 567-0047, JAPAN<br>
+<img src="./images/GaitDB_admin.png" alt="Mail address"><br>
+FAX: +81-6-6877-4375.<br>
+
+</body>
+</html>

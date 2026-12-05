@@ -1,0 +1,6 @@
+{
+  "visual_review_passed": true,
+  "preview_sha256": "b765f6f828aa40f0fa7915f3b5416b02dd64e6b1477767afaed601a9a9bdb3e3",
+  "observations": "Four correctly centered white-on-black human silhouettes; canonical 64x64 preprocessing; c1/c3 side views and c2/c4 frontal/rear views visible.",
+  "reviewed_before_full_feature_extraction": true
+}

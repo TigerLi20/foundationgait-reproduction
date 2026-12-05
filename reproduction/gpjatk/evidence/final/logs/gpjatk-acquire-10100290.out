@@ -1,0 +1,13 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10100290
+##  Job Name : gpjatk-acquire
+##  Nodelist : node1932
+##      CPUs : 
+##  Mem/Node : 16384 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 03:30:23 PM EST 2026
+###############################################################################
+Downloaded 16777216/6053707231 bytes; 1.0 MB/s
+Downloaded 33554432/6053707231 bytes; 1.0 MB/s
+Downloaded 50331648/6053707231 bytes; 1.0 MB/s
+[2026-12-04T15:31:22.086] error: *** JOB 10100290 ON node1932 CANCELLED AT 2026-12-04T15:31:22 DUE to SIGNAL Terminated ***

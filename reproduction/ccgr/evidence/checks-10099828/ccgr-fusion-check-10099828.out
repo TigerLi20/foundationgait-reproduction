@@ -1,0 +1,10 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 10099828
+##  Job Name : ccgr-fusion-check
+##  Nodelist : node1817
+##      CPUs : 
+##  Mem/Node : 4096 MB
+## Directory : /oscar/scratch/tfli/foundationgait/OpenGait
+##   Job Started : Fri Dec  4 03:09:52 PM EST 2026
+###############################################################################
+{"status": "passed", "checks": ["uniform initialization", "camera permutation invariance", "missing-view masking with NaNs", "all-missing rejection", "held-out synthetic reliability learning", "silhouette quality measurements"], "synthetic_only": true}

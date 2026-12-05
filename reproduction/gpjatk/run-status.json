@@ -1,0 +1,53 @@
+{
+  "objective": "Complete GPJATK multi-camera experiment and report after user authorized switch from CCGR. Continue autonomously; user asked to leave us working.",
+  "oscar": "ssh -S /tmp/codex-oscar-tfli -o BatchMode=yes tfli@ssh.ccv.brown.edu",
+  "work": "/oscar/scratch/tfli/foundationgait",
+  "durable_report": "/users/tfli/multiview-results/2026-12-04/GPJATK/final",
+  "jobs": {
+    "acquire": "10100349",
+    "prepare": "10101741",
+    "pilot": "10102346",
+    "extract": "10102347",
+    "experiment": "10102474",
+    "report": "10102475"
+  },
+  "data_validation": {
+    "subjects": 32,
+    "walking_takes": 166,
+    "camera_sequences": 664,
+    "raw_pngs": 82676,
+    "processed_frames": 82618,
+    "all_png_crcs_verified": true,
+    "all_four_raw_frame_ranges_match": true,
+    "visual_qc_passed": true
+  },
+  "protocol": "Four folds; each fit18/validation6/test8 identities. All32-person gallery at test, s1 enrollment, probes s2-s4 normal/s5-s8 clothes/s9-s10 bag. All12 single/12 pair/4 triple physical-camera configurations; three seeds per fixed/adaptive head; frozen0.03B/0.13B encoders. Protocol locked before extraction.",
+  "recoveries": [
+    "Initial single-stream download canceled in favor of 8 HTTP ranges; verified publisher MD5 b89f49365862910be9cc64175420c020.",
+    "Initial preparation 10100601 canceled during slow py7zr filesystem metadata restore; reprocessed existing PNGs with per-file archive size/CRC verification, completed10101741.",
+    "Pilot10100602 failed due another process occupying assigned GPU; excluded gpu3005 and added CUDA_DEVICE_ORDER=PCI_BUS_ID plus one-visible-GPU/free-memory checks. Initial dependent jobs were canceled and resubmitted."
+  ],
+  "current_state": "COMPLETE. All six final pipeline jobs exited0. Report, figures, CSVs, fitted heads and evidence copied locally. Large archives and feature caches remain on OSCAR.",
+  "remaining": [],
+  "notes": [
+    "User existing desktop10100535 and pending10088656 are unrelated; do not cancel them.",
+    "report.py uses opencv-python-headless package metadata.",
+    "Local source changes are uncommitted; unrelated .DS_Store changes preexist, leave them."
+  ],
+  "local_report": "/Users/tigerli/Documents/OpenGait/reproduction/gpjatk/evidence/final/report.html",
+  "key_results": {
+    "encoder": "0.13B",
+    "method": "equal distance average",
+    "single_rank1_normal_clothes_bag": [
+      63.715,
+      42.361,
+      61.905
+    ],
+    "three_camera_rank1_normal_clothes_bag": [
+      78.646,
+      52.083,
+      78.571
+    ],
+    "adaptive_vs_equal_embedding_average": "0.03B clothes: +5.09pp for2 cameras and+6.60pp for3; improvement not consistent on0.13B. Only6 changed-clothes subjects."
+  }
+}
