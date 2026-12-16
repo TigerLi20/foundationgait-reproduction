@@ -1,3 +1,5 @@
+import itertools
+import sys
 import copy
 import pickle
 from pathlib import Path
@@ -16,7 +18,8 @@ TEST_FOLDS = [
     ["020", "012", "013", "017", "015", "032", "030", "003"],
 ]
 SEEDS = [1, 2, 3]
-STEPS = 500
+STEPS = int(sys.argv[1])
+CAMERA_COUNTS = [1, 2, 3]
 METHODS = ["Matched single view", "3-camera equal averaging", "3-camera learned weights",
            "3-camera quality-adaptive weights", "3-camera distance averaging"]
 device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -141,7 +144,7 @@ def train(fit, use_quality, seed, qn):
 
 
 # 3. Four folds: learn weights on 24 people (18 train + 6 validation), test on the other 8
-correct = {m: {c: [] for c in CONDITIONS} for m in METHODS}
+correct = {k: {m: {c: [] for c in CONDITIONS} for m in METHODS} for k in CAMERA_COUNTS}
 for test_names in TEST_FOLDS:
     test = [SUBJECTS.index(s) for s in test_names]
     fit = [i for i in range(32) if i not in test]
@@ -153,37 +156,42 @@ for test_names in TEST_FOLDS:
     adaptive = [train(fit, True, s, qn) for s in SEEDS]
 
     for g in range(4):
-        views = [v for v in range(4) if v != g]
+        others = [v for v in range(4) if v != g]
         gallery = x[:, 0, g]
-        feats, quality, labels, takes = queries(test, views, qn)
-        labels = torch.tensor(test, device=device)[labels]
+        for k in CAMERA_COUNTS:
+            for combo in itertools.combinations(others, k):
+                views = list(combo)
+                feats, quality, labels, takes = queries(test, views, qn)
+                labels = torch.tensor(test, device=device)[labels]
 
-        single_d = [distance(feats[:, n], gallery) for n in range(3)]
-        hit = {}
-        single_hits = [(d.argmin(1) == labels).float() for d in single_d]
-        hit["Matched single view"] = torch.stack(single_hits).mean(0)
-        hit["3-camera equal averaging"] = (distance(feats.mean(1), gallery).argmin(1) == labels).float()
-        hit["3-camera distance averaging"] = (torch.stack(single_d).mean(0).argmin(1) == labels).float()
-        with torch.no_grad():
-            learned_hits = [(distance(m(feats, views, quality), gallery).argmin(1) == labels).float() for m in learned]
-            adaptive_hits = [(distance(m(feats, views, quality), gallery).argmin(1) == labels).float() for m in adaptive]
-        hit["3-camera learned weights"] = torch.stack(learned_hits).mean(0)
-        hit["3-camera quality-adaptive weights"] = torch.stack(adaptive_hits).mean(0)
+                single_d = [distance(feats[:, n], gallery) for n in range(k)]
+                single_hits = [(d.argmin(1) == labels).float() for d in single_d]
 
-        for m in METHODS:
-            for c, condition_takes in CONDITIONS.items():
-                mask = torch.tensor([t in condition_takes for t in takes], device=device)
-                correct[m][c].extend(hit[m][mask].tolist())
+                hit = {}
+                hit["Matched single view"] = torch.stack(single_hits).mean(0)
+                hit["3-camera equal averaging"] = (distance(feats.mean(1), gallery).argmin(1) == labels).float()
+                hit["3-camera distance averaging"] = (torch.stack(single_d).mean(0).argmin(1) == labels).float()
+                with torch.no_grad():
+                    learned_hits = [(distance(m(feats, views, quality), gallery).argmin(1) == labels).float() for m in learned]
+                    adaptive_hits = [(distance(m(feats, views, quality), gallery).argmin(1) == labels).float() for m in adaptive]
+                hit["3-camera learned weights"] = torch.stack(learned_hits).mean(0)
+                hit["3-camera quality-adaptive weights"] = torch.stack(adaptive_hits).mean(0)
+
+                for m in METHODS:
+                    for c, condition_takes in CONDITIONS.items():
+                        mask = torch.tensor([t in condition_takes for t in takes], device=device)
+                        correct[k][m][c].extend(hit[m][mask].tolist())
 
 
-# 4. Results table (Rank-1 accuracy, %)
-lines = ["Method,Normal,Bag,Changed clothes"]
-for m in METHODS:
-    normal = 100 * np.mean(correct[m]["Normal"])
-    bag = 100 * np.mean(correct[m]["Bag"])
-    clothes = 100 * np.mean(correct[m]["Clothes"])
-    lines.append(f"{m},{normal:.2f},{bag:.2f},{clothes:.2f}")
+# 4. Results table (Rank-1 accuracy, %), one block per number of probe cameras
+lines = ["Cameras,Method,Normal,Bag,Changed clothes"]
+for k in CAMERA_COUNTS:
+    for m in METHODS:
+        normal = 100 * np.mean(correct[k][m]["Normal"])
+        bag = 100 * np.mean(correct[k][m]["Bag"])
+        clothes = 100 * np.mean(correct[k][m]["Clothes"])
+        lines.append(f"{k},{m},{normal:.2f},{bag:.2f},{clothes:.2f}")
 
 print("\n".join(lines))
 Path("multiview/results").mkdir(parents=True, exist_ok=True)
-Path("multiview/results/gpjatk_results.csv").write_text("\n".join(lines) + "\n")
+Path("multiview/results/gpjatk_results_k123.csv").write_text("\n".join(lines) + "\n")
